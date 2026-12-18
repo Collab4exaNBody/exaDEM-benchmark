@@ -1,0 +1,103 @@
+# Flexion 3 points d'une poutre en "granite" faite de 40 x 1 copies (x, y) d'un bloc
+# de 10000 fragments 1 x 2 x 10, periodique en x/y, genere par make_block_f3p.py.
+#
+# SYSTEME D'UNITES : mm, g, ms  ->  force N, contrainte MPa, energie N.mm (= mJ), vitesse m/s
+#   Les suffixes "m" et "s" ci-dessous sont conserves pour le parseur exaNBody (unites
+#   internes SI, aucune conversion) : lire "m" = mm et "s" = ms. NE PAS les remplacer par
+#   "mm"/"ms", sinon exaNBody les convertirait et casserait la coherence avec kn, density, etc.
+#
+# Poutre : 40 x 2 (periodique en y) x 9.998 mm, 400000 fragments (d ~ 0.126 mm).
+# Appuis a x = +/-18 mm (portee 36 mm, portee/hauteur = 3.6), poincon a x = 0 descendant a 1 m/s.
+# Rayon des appuis et du poincon : 1 mm.
+#
+# Materiau cible : granite, calibre sur la RESISTANCE (poutre non entaillee)
+#   rho = 2650 kg/m3, E ~ 50 GPa, nu ~ 0.25, sigma_t vise ~ 10 MPa
+#   kn(lien) ~ E.d, kt/kn = 2(1-nu)/(2-nu) ~ 0.86, g ~ sigma_t^2.d/(2E)  (valeur effective,
+#   pas la tenacite reelle de 45 J/m2 -> voir variante entaillee)
+#   A calibrer : verifier E et sigma_t du modele sur un essai de traction/compression simple.
+#
+# Note : 10000 formes differentes -> exaNBody compile avec -DXNB_PARTICLE_TYPE_INT=uint16_t.
+# Lancement : exaDEM f3p_granite.msp --nogpu   (ou mpirun -n P exaDEM f3p_granite.msp --nogpu)
+
+includes:
+#  - config_fragmentation.msp
+  - proto_config_fragmentation_gpu.msp
+
+trigger_dump_broken_interface: nop
+
+io_tree:
+  - io_config:
+     dir_name: "F3P_GRANITE_40x1"
+
+input_data:
+  - read_conf_rockable:
+     filename: beam.conf
+     bounds_mode: DOMAIN
+  - density_from_shape:
+     density: 2.65e-3                 # g/mm3  (= 2650 kg/m3)
+  - inertia_from_shape
+  - set_velocity:
+     value: [0, 0, 0]
+  - replicate_domain:
+     repeat: [ 1 , 1 , 1 ]
+  # contacts fragment-fragment (apres rupture) : ~2x la raideur des liens
+  - multimat_contact_params:
+     default_config: { dncut: 0, kn: 1.3e4, kt: 1.1e4, kr: 0.0, fc: 0.0, mu: 0.6, damp_rate: 0.5 }
+  # contacts fragment-outil (acier) : frottement plus faible
+  - drivers_contact_params:
+     default_config: { dncut: 0, kn: 1.3e4, kt: 1.1e4, kr: 0.0, fc: 0.0, mu: 0.3, damp_rate: 0.5 }
+  # liens cohesifs : kn ~ E.d = 50e3 MPa x 0.126 mm ; g en N/mm (1.3e-4 N/mm = 0.13 J/m2)
+  - inner_bond_params:
+     default_config: { kn: 6.3e3, kt: 5.4e3, damp_rate: 0.5, g: 1.3e-4 }
+
+compute_force:
+  - contact_multimat_polyhedron
+  - inner_bond_polyhedron
+
+setup_drivers:
+  # appuis : centre z = -(R + 1e-4), R = 1 mm  -> sommet a 1e-4 mm sous la poutre
+  - register_rshape:
+     id: 0
+     state: {center: [18.000000, 0, -1.000100]}
+     params:
+        motion_type: STATIONARY
+     filename: support_right.shp
+     minkowski: 1.0 m
+  - register_rshape:
+     id: 1
+     state: {center: [-18.000000, 0, -1.000100]}
+     params:
+        motion_type: STATIONARY
+     filename: support_left.shp
+     minkowski: 1.0 m
+  # poincon : centre z = 9.998 + R + 0.002 -> jeu de 2 microns avec le dessus de la poutre
+  - register_rshape:
+     id: 2
+     state: {center: [0., 0, 11.000000]}
+     params: { motion_type: LINEAR_MOTION, motion_vector: [0,0,-1], const_vel: 0.25 }
+     filename: punch.shp
+     minkowski: 1.0 m
+
+domain:
+  cell_size: 0.33333333333333331 m
+  periodic: [false, true, false]
+  # z elargi de 2 mm en bas et en haut pour contenir les appuis et le poincon de rayon 1 mm
+  grid_dims: [124, 6, 45]
+  bounds: [[-20.533333333333331 m, -1 m, -2.43343333233333337 m], [20.799999999999997 m, 1 m, 12.566566667666667 m]]
+  expandable: true
+
+global:
+  # dt_crit ~ sqrt(m/k) = sqrt(5.3e-6 g / 1.3e4 N/mm) ~ 2e-5 ms -> dt ~ 0.15 dt_crit
+  dt: 1.0e-6 s                        # = 3e-6 ms
+  # 70000 x 3e-6 ms = 0.21 ms -> descente du poincon ~ 0.21 mm a 1 m/s (rupture attendue avant)
+  simulation_end_iteration: 20000
+  simulation_dump_frequency: -1
+  analysis_interaction_dump_frequency: -1
+  simulation_log_frequency: 500
+  simulation_paraview_frequency: -1
+  analysis_dump_stress_tensor_frequency: -1
+  apply_particle_sticking: true
+  sticking_threshold: 1e-3
+  # les jonctions entre copies correspondent un peu moins bien que les faces internes
+  sticking_area_tolerance: 0.05
+  rcut_inc: 0.01
