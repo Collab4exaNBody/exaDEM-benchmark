@@ -4,10 +4,10 @@
 # exaDEM environment of the machine.
 cd "$(dirname "$0")"
 
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 1 -n 4 -c 8 exaDEM f3p1gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-01.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 1 -n 8 -c 8 exaDEM f3p2gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-02.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 1 -n 16 -c 8 exaDEM f3p4gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-04.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 2 -n 32 -c 8 exaDEM f3p8gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-08.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 4 -n 64 -c 8 exaDEM f3p16gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-16.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 8 -n 128 -c 8 exaDEM f3p32gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-32.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -A PROJ -N 16 -n 256 -c 8 exaDEM f3p64gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-64.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 4 -c 8 exaDEM f3p1gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-01.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 8 -c 8 exaDEM f3p2gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-02.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 16 -c 8 exaDEM f3p4gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-04.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 2 -n 32 -c 8 exaDEM f3p8gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-08.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 4 -n 64 -c 8 exaDEM f3p16gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-16.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 8 -n 128 -c 8 exaDEM f3p32gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-32.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 16 -n 256 -c 8 exaDEM f3p64gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/slab-cpu-64.txt 2>&1

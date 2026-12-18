@@ -4,10 +4,10 @@
 # exaDEM environment of the machine.
 cd "$(dirname "$0")"
 
-srun -C GENOA --exclusive -t 120 -A PROJ -N 1 -n 3 -c 8 --threads-per-core=1 exaDEM f3p1gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-01.txt 2>&1
-srun -C GENOA --exclusive -t 120 -A PROJ -N 1 -n 6 -c 8 --threads-per-core=1 exaDEM f3p2gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-02.txt 2>&1
-srun -C GENOA --exclusive -t 120 -A PROJ -N 1 -n 12 -c 8 --threads-per-core=1 exaDEM f3p4gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-04.txt 2>&1
-srun -C GENOA --exclusive -t 120 -A PROJ -N 1 -n 24 -c 8 --threads-per-core=1 exaDEM f3p8gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-08.txt 2>&1
-srun -C GENOA --exclusive -t 120 -A PROJ -N 2 -n 48 -c 8 --threads-per-core=1 exaDEM f3p16gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-16.txt 2>&1
-srun -C GENOA --exclusive -t 120 -A PROJ -N 4 -n 96 -c 8 --threads-per-core=1 exaDEM f3p32gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-32.txt 2>&1
-srun -C GENOA --exclusive -t 120 -A PROJ -N 8 -n 192 -c 8 --threads-per-core=1 exaDEM f3p64gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-64.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 1 -n 3 -c 8 --threads-per-core=1 exaDEM f3p1gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-01.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 1 -n 6 -c 8 --threads-per-core=1 exaDEM f3p2gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-02.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 1 -n 12 -c 8 --threads-per-core=1 exaDEM f3p4gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-04.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 1 -n 24 -c 8 --threads-per-core=1 exaDEM f3p8gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-08.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 2 -n 48 -c 8 --threads-per-core=1 exaDEM f3p16gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-16.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 4 -n 96 -c 8 --threads-per-core=1 exaDEM f3p32gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-32.txt 2>&1
+srun -C GENOA --exclusive -t 120 -N 8 -n 192 -c 8 --threads-per-core=1 exaDEM f3p64gpu-slab-cpu.msp --nogpu --omp_num_threads 8 > logs/adastra/slab-cpu-64.txt 2>&1

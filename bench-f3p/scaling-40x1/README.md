@@ -9,13 +9,15 @@ Tout part de la solution initiale **40x1** : 400 000 fragments, une poutre 40 ×
 | `weak_20k/` | weak scaling sur 20 000 pas, de 1 à 64 GPU, avec 400 000 fragments par GPU (`replicate_domain` vaut `[1, N, 1]`) |
 | `node1_100k/` | comparaison sur un nœud, 100 000 pas, 400 000 fragments |
 
+`--exadem` (ou `--exe`) indique le chemin d'exaDEM **sur la machine cible**. Par défaut, le script prend `$EXADEM`, et sinon `exaDEM` du `PATH`. Sur Topaze, les commandes `ccc_mprun` contiennent `-m scratch,work` (champ `launcher_opts` du profil).
+
 Les `.msp` sont **identiques quelle que soit la machine**. Seules les commandes changent : elles sont dans `commands_<machine>_*.sh` et écrivent leurs logs dans `logs/<machine>/`. Les dossiers générés contiennent des liens symboliques vers `init_40x1/`. Chaque run écrit dans son propre `dir_name`, ce qui permet de tous les lancer depuis le même dossier.
 
 ## Utilisation
 
 ```bash
-python3 make_scaling_runs.py --machine topaze  -A <projet>                 # ccc_mprun
-python3 make_scaling_runs.py --machine adastra -A <compte> --only weak     # srun
+python3 make_scaling_runs.py --machine topaze  -A <projet> --exadem /chemin/build-exaDEM/exaDEM   # ccc_mprun
+python3 make_scaling_runs.py --machine adastra -A <compte> --only weak                            # srun
 python3 make_scaling_runs.py --help
 ```
 

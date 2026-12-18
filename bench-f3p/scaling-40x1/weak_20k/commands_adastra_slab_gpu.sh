@@ -4,10 +4,10 @@
 # exaDEM environment of the machine.
 cd "$(dirname "$0")"
 
-srun -C MI250 --exclusive -t 30 -A PROJ -N 1 -n 1 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p1gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-01.txt 2>&1
-srun -C MI250 --exclusive -t 30 -A PROJ -N 1 -n 2 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p2gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-02.txt 2>&1
-srun -C MI250 --exclusive -t 30 -A PROJ -N 1 -n 4 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p4gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-04.txt 2>&1
-srun -C MI250 --exclusive -t 30 -A PROJ -N 1 -n 8 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p8gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-08.txt 2>&1
-srun -C MI250 --exclusive -t 30 -A PROJ -N 2 -n 16 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p16gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-16.txt 2>&1
-srun -C MI250 --exclusive -t 30 -A PROJ -N 4 -n 32 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p32gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-32.txt 2>&1
-srun -C MI250 --exclusive -t 30 -A PROJ -N 8 -n 64 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p64gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-64.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 1 -n 1 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p1gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-01.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 1 -n 2 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p2gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-02.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 1 -n 4 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p4gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-04.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 1 -n 8 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p8gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-08.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 2 -n 16 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p16gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-16.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 4 -n 32 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p32gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-32.txt 2>&1
+srun -C MI250 --exclusive -t 30 -N 8 -n 64 -c 8 --threads-per-core=1 --gpus-per-task=1 --gpu-bind=closest exaDEM f3p64gpu-slab.msp --omp_num_threads 8 > logs/adastra/slab-gpu-64.txt 2>&1

@@ -4,10 +4,10 @@
 # exaDEM environment of the machine.
 cd "$(dirname "$0")"
 
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 1 -n 1 -c 32 exaDEM f3p1gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-01.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 1 -n 2 -c 32 exaDEM f3p2gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-02.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 1 -n 4 -c 32 exaDEM f3p4gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-04.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 2 -n 8 -c 32 exaDEM f3p8gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-08.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 4 -n 16 -c 32 exaDEM f3p16gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-16.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 8 -n 32 -c 32 exaDEM f3p32gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-32.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -A PROJ -N 16 -n 64 -c 32 exaDEM f3p64gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-64.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 1 -c 32 exaDEM f3p1gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-01.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 2 -c 32 exaDEM f3p2gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-02.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 4 -c 32 exaDEM f3p4gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-04.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 2 -n 8 -c 32 exaDEM f3p8gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-08.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 4 -n 16 -c 32 exaDEM f3p16gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-16.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 8 -n 32 -c 32 exaDEM f3p32gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-32.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 16 -n 64 -c 32 exaDEM f3p64gpu-slab.msp --omp_num_threads 32 > logs/topaze/slab-gpu-64.txt 2>&1

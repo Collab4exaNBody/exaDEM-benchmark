@@ -26,7 +26,7 @@ The launch commands are printed and written to <campaign>/commands_<machine>_*.s
 Logs go to <campaign>/logs/<machine>/.
 
 Usage:
-  python3 make_scaling_runs.py --machine topaze -A <project>
+  python3 make_scaling_runs.py --machine topaze -A <project> --exadem /path/to/build/exaDEM
   python3 make_scaling_runs.py --machine adastra -A <account> --only weak
 """
 
@@ -51,11 +51,12 @@ CPU_CONFIG = "config_fragmentation.msp"
 MACHINES = {
     # a100 nodes: 4 A100 + 128 cores ; milan nodes: 128 cores
     "topaze": dict(launcher="ccc_mprun", gpu_part="a100", cpu_part="milan",
+                   launcher_opts=["-m", "scratch,work"],
                    gpus_per_node=4, threads_per_gpu=32, cpu_node_cores=128,
                    cpu_cores_per_gpu=32, node_gpus=[1, 4]),
     # MI250 nodes: 4 MI250X = 8 GCDs + 64 cores ; GENOA nodes: 192 cores.
     # 1 GCD = 24 GENOA cores (192 / 8): same "one GPU node = one CPU node" rule as on Topaze.
-    "adastra": dict(launcher="srun", gpu_part="MI250", cpu_part="GENOA",
+    "adastra": dict(launcher="srun", gpu_part="MI250", cpu_part="GENOA", launcher_opts=[],
                     gpus_per_node=8, threads_per_gpu=8, cpu_node_cores=192,
                     cpu_cores_per_gpu=24, node_gpus=[1, 4, 8]),
 }
@@ -181,12 +182,12 @@ class Launcher:
         a, m = self.a, self.m
         part = m["gpu_part"] if gpu else m["cpu_part"]
         if m["launcher"] == "ccc_mprun":
-            cmd = ["ccc_mprun", "-p", part, "-x", "-T", str(time_s)]
+            cmd = ["ccc_mprun", "-p", part, "-x", "-T", str(time_s)] + m["launcher_opts"]
             if a.account:
                 cmd += ["-A", a.account]
             cmd += ["-N", str(nodes), "-n", str(ranks), "-c", str(threads)]
         else:  # srun (Adastra)
-            cmd = ["srun", "-C", part, "--exclusive", "-t", str(math.ceil(time_s / 60))]
+            cmd = ["srun", "-C", part, "--exclusive", "-t", str(math.ceil(time_s / 60))] + m["launcher_opts"]
             if a.account:
                 cmd += ["-A", a.account]
             cmd += ["-N", str(nodes), "-n", str(ranks), "-c", str(threads), "--threads-per-core=1"]
@@ -347,7 +348,9 @@ def main():
                         f"{GPU_CONFIG} runs the exact GPU operator list on CPU)")
     p.add_argument("--no-cpu-slab", action="store_true",
                    help="do not generate the CPU slab runs (only 6 cells along y per copy)")
-    p.add_argument("--exe", default="exaDEM", help="exaDEM executable")
+    p.add_argument("--exe", "--exadem", dest="exe", default=os.environ.get("EXADEM", "exaDEM"),
+                   help="exaDEM executable: path on the target machine, e.g. ~/build-exaDEM/exaDEM "
+                        "(default: $EXADEM, else 'exaDEM' from the PATH)")
     p.add_argument("-A", "--account", default="", help="project / account (-A)")
     p.add_argument("--launcher-extra", default="", help="extra options of ccc_mprun / srun")
     p.add_argument("--weak-gpu-time", type=int, default=1800, help="time limit (s), weak GPU runs")
