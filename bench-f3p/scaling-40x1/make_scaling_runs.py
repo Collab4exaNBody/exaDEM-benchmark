@@ -203,11 +203,11 @@ class Launcher:
 
     def gpu(self, msp, ngpu, log, time_s):
         nodes = math.ceil(ngpu / self.m["gpus_per_node"])
-        return self._cmd(True, nodes, ngpu, self.m["threads_per_gpu"], time_s, msp) + f" > {log} 2>&1"
+        return self._cmd(True, nodes, ngpu, self.m["threads_per_gpu"], time_s, msp) + f" > {log} 2>&1 &"
 
     def cpu(self, msp, ranks, threads, log, time_s):
         nodes = math.ceil(ranks * threads / self.m["cpu_node_cores"])
-        return self._cmd(False, nodes, ranks, threads, time_s, msp) + f" > {log} 2>&1"
+        return self._cmd(False, nodes, ranks, threads, time_s, msp) + f" > {log} 2>&1 &"
 
 
 def prepare_dir(name, machine):
@@ -243,6 +243,7 @@ def write_commands(d, fname, header, cmds):
         f.write('cd "$(dirname "$0")"\n\n')
         for c in cmds:
             f.write(c + "\n")
+        f.write('\ncd "$OLDPWD"\n')
     os.chmod(path, 0o750)
     return path
 
@@ -252,6 +253,7 @@ def print_block(d, path, cmds):
     print(f"cd {os.path.relpath(d, HERE)}")
     for c in cmds:
         print(c)
+    print(f"cd {os.path.relpath(HERE, d)}")
 
 
 def weak(args, mname, m, launcher):

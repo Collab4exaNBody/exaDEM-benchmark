@@ -4,10 +4,12 @@
 # exaDEM environment of the machine.
 cd "$(dirname "$0")"
 
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 1 -c 32 exaDEM f3p1gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-01.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 2 -c 32 exaDEM f3p2gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-02.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 4 -c 32 exaDEM f3p4gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-04.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 2 -n 8 -c 32 exaDEM f3p8gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-08.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 4 -n 16 -c 32 exaDEM f3p16gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-16.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 8 -n 32 -c 32 exaDEM f3p32gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-32.txt 2>&1
-ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 16 -n 64 -c 32 exaDEM f3p64gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-64.txt 2>&1
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 1 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p1gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-01.txt 2>&1 &
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 2 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p2gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-02.txt 2>&1 &
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 1 -n 4 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p4gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-04.txt 2>&1 &
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 2 -n 8 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p8gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-08.txt 2>&1 &
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 4 -n 16 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p16gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-16.txt 2>&1 &
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 8 -n 32 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p32gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-32.txt 2>&1 &
+ccc_mprun -p a100 -x -T 1800 -m scratch,work -N 16 -n 64 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p64gpu-rcb.msp --omp_num_threads 32 > logs/topaze/rcb-gpu-64.txt 2>&1 &
+
+cd "$OLDPWD"

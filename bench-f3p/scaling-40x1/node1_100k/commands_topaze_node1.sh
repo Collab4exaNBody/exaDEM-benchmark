@@ -5,12 +5,14 @@
 cd "$(dirname "$0")"
 
 # full OpenMP 1x128
-ccc_mprun -p milan -x -T 14400 -m scratch,work -N 1 -n 1 -c 128 exaDEM f3p-node-cpu-omp.msp --nogpu --omp_num_threads 128 > logs/topaze/cpu-omp-1x128.txt 2>&1
+ccc_mprun -p milan -x -T 14400 -m scratch,work -N 1 -n 1 -c 128 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p-node-cpu-omp.msp --nogpu --omp_num_threads 128 > logs/topaze/cpu-omp-1x128.txt 2>&1 &
 # full MPI 128x1
-ccc_mprun -p milan -x -T 14400 -m scratch,work -N 1 -n 128 -c 1 exaDEM f3p-node-cpu-mpi.msp --nogpu --omp_num_threads 1 > logs/topaze/cpu-mpi-128x1.txt 2>&1
+ccc_mprun -p milan -x -T 14400 -m scratch,work -N 1 -n 128 -c 1 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p-node-cpu-mpi.msp --nogpu --omp_num_threads 1 > logs/topaze/cpu-mpi-128x1.txt 2>&1 &
 # hybrid 16x8
-ccc_mprun -p milan -x -T 14400 -m scratch,work -N 1 -n 16 -c 8 exaDEM f3p-node-cpu-hyb.msp --nogpu --omp_num_threads 8 > logs/topaze/cpu-hyb-16x8.txt 2>&1
+ccc_mprun -p milan -x -T 14400 -m scratch,work -N 1 -n 16 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p-node-cpu-hyb.msp --nogpu --omp_num_threads 8 > logs/topaze/cpu-hyb-16x8.txt 2>&1 &
 # 1 GPU(s): 1 MPI x 32 OpenMP
-ccc_mprun -p a100 -x -T 7200 -m scratch,work -N 1 -n 1 -c 32 exaDEM f3p-node-1gpu.msp --omp_num_threads 32 > logs/topaze/1gpu.txt 2>&1
+ccc_mprun -p a100 -x -T 7200 -m scratch,work -N 1 -n 1 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p-node-1gpu.msp --omp_num_threads 32 > logs/topaze/1gpu.txt 2>&1 &
 # 4 GPU(s): 4 MPI x 32 OpenMP
-ccc_mprun -p a100 -x -T 7200 -m scratch,work -N 1 -n 4 -c 32 exaDEM f3p-node-4gpu.msp --omp_num_threads 32 > logs/topaze/4gpu.txt 2>&1
+ccc_mprun -p a100 -x -T 7200 -m scratch,work -N 1 -n 4 -c 32 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p-node-4gpu.msp --omp_num_threads 32 > logs/topaze/4gpu.txt 2>&1 &
+
+cd "$OLDPWD"

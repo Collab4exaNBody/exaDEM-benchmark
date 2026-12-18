@@ -4,10 +4,12 @@
 # exaDEM environment of the machine.
 cd "$(dirname "$0")"
 
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 4 -c 8 exaDEM f3p1gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-01.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 8 -c 8 exaDEM f3p2gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-02.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 16 -c 8 exaDEM f3p4gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-04.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 2 -n 32 -c 8 exaDEM f3p8gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-08.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 4 -n 64 -c 8 exaDEM f3p16gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-16.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 8 -n 128 -c 8 exaDEM f3p32gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-32.txt 2>&1
-ccc_mprun -p milan -x -T 7200 -m scratch,work -N 16 -n 256 -c 8 exaDEM f3p64gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-64.txt 2>&1
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 4 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p1gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-01.txt 2>&1 &
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 8 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p2gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-02.txt 2>&1 &
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 1 -n 16 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p4gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-04.txt 2>&1 &
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 2 -n 32 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p8gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-08.txt 2>&1 &
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 4 -n 64 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p16gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-16.txt 2>&1 &
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 8 -n 128 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p32gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-32.txt 2>&1 &
+ccc_mprun -p milan -x -T 7200 -m scratch,work -N 16 -n 256 -c 8 /ccc/scratch/cont002/den/pratraph/build/exaDEM f3p64gpu-rcb-cpu.msp --nogpu --omp_num_threads 8 > logs/topaze/rcb-cpu-64.txt 2>&1 &
+
+cd "$OLDPWD"
