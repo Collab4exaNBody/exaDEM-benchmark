@@ -198,7 +198,7 @@ class Launcher:
         cmd += [a.exe, msp]
         if not gpu:
             cmd += ["--nogpu"]
-        cmd += ["--omp_num_threads", str(threads)]
+        cmd += ["--omp_num_threads", str(threads), "--profiling-summary"]
         return " ".join(cmd)
 
     def gpu(self, msp, ngpu, log, time_s):
