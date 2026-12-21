@@ -18,6 +18,8 @@ Les `.msp` sont **identiques quelle que soit la machine**. Seules les commandes 
 ```bash
 python3 make_scaling_runs.py --machine topaze  -A <projet> --exadem /chemin/build-exaDEM/exaDEM   # ccc_mprun
 python3 make_scaling_runs.py --machine adastra -A <compte> --only weak                            # srun
+python3 make_scaling_runs.py --machine mi250x  -A genden15                                       # jobs sbatch
+python3 make_scaling_runs.py --machine mi300a  -A genden15                                       # jobs sbatch
 python3 make_scaling_runs.py --help
 ```
 
@@ -27,8 +29,24 @@ python3 make_scaling_runs.py --help
 |---|---|---|---|---|---|
 | topaze (`a100` / `milan`) | 4 A100 | 32 | 128 | 32 cœurs | 1, 4 |
 | adastra (`MI250` / `GENOA`) | 8 GCD | 8 | 192 | 24 cœurs | 1, 4, 8 |
+| mi250x (`MI250` / `GENOA`) | 8 GCD | 8 | 192 | 24 cœurs | 1, 4, 8 |
+| mi300a (`MI300` / `GENOA`) | 4 APU | 24 | 192 | 48 cœurs | 1, 4 |
 
 Sur les deux machines, l'équivalence vient de la même règle : un nœud GPU équivaut à un nœud CPU. On peut la changer avec `--cpu-cores-per-gpu`.
+
+### Profils mi250x et mi300a (Adastra, jobs sbatch)
+
+Ces deux profils lancent les calculs comme `cas_test_plan_incline/weak_scaling.sh`. Chaque run est un job `<campagne>/batch/<machine>/<run>.sbatch`, et `commands_<machine>_*.sh` ne fait que les soumettre. Le job charge l'environnement de l'install (`install_mi250x` ou `install_mi300a`, chemin dans `MACHINES`), vérifie les bibliothèques avec `ldd` et écrit sa sortie dans `logs/<machine>/<run>.txt`, que lit `collect_scaling_runs.py`.
+
+Les runs GPU utilisent MPI GPU-aware (GTL) : `MPICH_GPU_SUPPORT_ENABLED=1`, `HSA_XNACK=1`, et `staging_buffer` reste à sa valeur par défaut (`false`), donc les `.msp` ne changent pas.
+
+- **mi250x** : un rang par GCD. La GTL plante sur la mémoire `hipMallocManaged` en intra-nœud ; l'install `install_mi250x` contient exaDEM et exaNBody modifiés (`m_receives` reçu dans un buffer hôte).
+- **mi300a** : un rang par APU, avec `ONIKA_UNIFIED_MEMORY=1` (onika modifié dans `install_mi300a`). Avec un seul rang, il n'y a pas d'échange MPI : le run garde la mémoire managée (`ONIKA_UNIFIED_MEMORY=0`).
+- Les runs CPU tournent sur les nœuds GENOA, sans GTL (`MPICH_GPU_SUPPORT_ENABLED=0`). Ils sont les mêmes pour les deux profils : il suffit de les lancer depuis un seul des deux.
+
+```bash
+cd weak_20k && ./commands_mi300a_rcb_gpu.sh
+```
 
 ## weak_20k
 
