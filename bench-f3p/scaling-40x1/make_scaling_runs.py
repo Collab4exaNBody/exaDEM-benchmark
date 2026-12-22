@@ -349,9 +349,11 @@ def prepare_dir(name, machine):
     return d
 
 
-# Several copies: the fragments read by rank 0 are first spread over the ranks (RCB, whatever the load
-# balancing of the run), so that each rank replicates only its own part. Otherwise rank 0 alone holds the
-# ny copies until init_particles (MI250X GCD, 64 GB: out of memory from 32 GPUs on). ghost_dist 0: no
+# Every run, even with a single copy: the fragments read by rank 0 are first spread over the ranks (RCB,
+# whatever the load balancing of the run), so that each rank replicates only its own part. Otherwise rank 0
+# alone holds the ny copies until init_particles (MI250X GCD, 64 GB: out of memory from 32 GPUs on), and
+# with a single copy its arrays keep the layout of the read: on 1 MI250X card (2 ranks) its inner bond
+# kernel was 50% slower than the one of rank 1 (9.7 vs 6.5 ms), 7.3 / 7.8 ms with this step. ghost_dist 0: no
 # ghost layer yet, init_particles migrates again with the real one. migrate_cell_particles (exaNBody) moves
 # the particles only: the _interaction_opt variant would also create the per-cell interaction storage
 # for the grid before replication, smaller than the replicated grid (segfault in init_particles).
@@ -365,7 +367,7 @@ PRE_REPLICATE = """\
 
 def write_msp(d, fname, *, title, config, dir_name, ny, steps, lb):
     text = TEMPLATE.format(title=title, config=config, dir_name=dir_name,
-                           pre_replicate=PRE_REPLICATE if ny > 1 else "",
+                           pre_replicate=PRE_REPLICATE,
                            ny=ny, npart=400000 * ny, steps=steps,
                            pp_tail=GPU_PP_TAIL if config == GPU_CONFIG else "",
                            load_balance=LB_RCB if lb == "rcb" else LB_SLAB)

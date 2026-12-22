@@ -195,6 +195,19 @@ def collect(campaign, machine_filter):
                 runs[(machine, r["run"])] = r
     rows = sorted(runs.values(), key=lambda r: (r["machine"], r["series"], r["n"], r["run"]))
 
+    # weak scaling, 1 GPU: RCB and SLAB both use the faster of the two runs (same work, only the split of
+    # the ranks of one GPU differs), so that the reference of both series is the most efficient one.
+    # The copied row keeps its run name and notes the source run in "ref_from".
+    for machine in {r["machine"] for r in rows}:
+        one = [r for r in rows if r["machine"] == machine and r["arch"] == "GPU" and r["n"] == 1
+               and r["series"] in ("RCB-GPU", "SLAB-GPU") and r["status"] == "ok" and r.get("loop_s")]
+        if len(one) == 2:
+            best, other = sorted(one, key=lambda r: r["loop_s"])
+            keep = {k: other[k] for k in ("run", "series", "arch", "lb", "n", "msp", "log", "machine")
+                    if k in other}
+            other.clear(); other.update(best); other.update(keep)
+            other["ref_from"] = best["run"]
+
     # weak scaling: efficiency t_loop(smallest N) / t_loop(N), per machine and series
     ref = {}
     for r in rows:
@@ -225,13 +238,13 @@ COLUMNS = [  # (key, header, format)
     ("contact_s", "contact(s)", "{:.1f}"), ("check_update_s", "chk&upd(s)", "{:.1f}"),
     ("upd_full_n", "#full", "{}"), ("force_maxinb", "force imb", "{:.2f}"),
     ("first_iter_s", "init(s)", "{:.1f}"), ("broken", "broken", "{}"),
-    ("status", "status", "{}"),
+    ("status", "status", "{}"), ("ref_from", "copied from", "{}"),
 ]
 CSV_KEYS = ["machine", "run", "series", "arch", "lb", "n", "msp", "log", "status", "ranks",
             "threads", "gpu_type", "particles", "steps_target", "steps_done", "sim_s",
             "first_iter_s", "loop_s", "ms_per_step", "mpart_steps_s", "eff", "speedup_vs_omp",
             "force_s", "bond_s", "contact_s", "check_update_s", "displ_s", "upd_full_s",
-            "upd_full_n", "upd_fast_s", "force_maxinb", "broken"]
+            "upd_full_n", "upd_fast_s", "force_maxinb", "broken", "ref_from"]
 
 
 def fmt(r, key, f):

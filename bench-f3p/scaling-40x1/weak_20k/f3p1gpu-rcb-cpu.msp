@@ -29,6 +29,10 @@ input_data:
   - inertia_from_shape
   - set_velocity:
      value: [0, 0, 0]
+  - cost_model
+  - load_balance_rcb
+  - migrate_cell_particles:
+     ghost_dist: 0.0
   - replicate_domain:
      repeat: [ 1 , 1 , 1 ]
   # contacts fragment-fragment (apres rupture) : ~2x la raideur des liens

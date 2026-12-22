@@ -1,0 +1,1674 @@
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+Currently Loaded Modules:
+  1) cpe/25.09           5) libfabric/2.2.0rc1    9) rocm/7.2.0
+  2) craype-x86-trento   6) craype-network-ofi   10) gmake/4.4.1
+  3) gcc-native/13.3     7) cray-libsci/25.09.0  11) cmake/4.4.3
+  4) craype/2.7.35       8) PrgEnv-gnu/8.6.0     12) cray-mpich/9.1.0
+
+ 
+
+	libmpi_gtl_hsa.so.0 => /opt/cray/pe/mpich/9.1.0/ofi/gnu/11.2/lib/libmpi_gtl_hsa.so.0 (0x0000150e77246000)
+	libamdhip64.so.7 => /opt/rocm-7.2.0/lib/libamdhip64.so.7 (0x0000150e74219000)
+	libhsa-runtime64.so.1 => /opt/rocm-7.2.0/lib/libhsa-runtime64.so.1 (0x0000150e73e22000)
+	libmpi_gnu.so.12 => /opt/cray/pe/mpich/9.1.0/ofi/gnu/11.2/lib/libmpi_gnu.so.12 (0x0000150e71787000)
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+
+Version : 1.2.0
+MPI     : 192  processes
+CPU     : 384  cores (max 384) : 0-383
+OpenMP  : 8    threads (v5.0 nest=2)
+SIMD    : AVX2
+SOATL   : align=32 , vec=8
+hip    : v22.0.0 (no GPU) , mem. align 256
+*SUPPRESS* sim.simulation_state
+
+_______________  ___  _____  ________  ___________   _____   
+\_   _____/\   \/  / /  _  \ \______ \ \_   _____/  /     \  
+ |    __)_  \     / /  /_\  \ |    |  \ |    __)_  /  \ /  \ 
+ |        \ /     \/    |    \|    `   \|        \/    Y    \
+/_______  //___/\  \____|__  /_______  /_______  /\____|__  /
+        \/       \_/       \/        \/        \/         \/ 
+
+=========== hip ================
+No GPU found
+=================================
+
+============ Update Ghost Configuration =========
+mpi_tag             = 0
+gpu_buffer_pack     = false
+async_buffer_pack   = true
+staging_buffer      = false
+serialize_pack_send = true
+wait_all            = false
+alloc_on_device     = 0
+=================================================
+
+
+==================== IO Directory Configuration =================
+Directory Name:             W20K_SLAB_CPU_32
+Log Filename:               W20K_SLAB_CPU_32/log.txt
+Avg Stress Tensor Filename: W20K_SLAB_CPU_32/AvgStressTensor.txt
+Interaction Basename Dir:   W20K_SLAB_CPU_32/ExaDEMAnalyses/InteractionOutputDir-
+Paraview Files Directory:   W20K_SLAB_CPU_32/ParaviewOutputs/
+Checkpoint Files Directory: W20K_SLAB_CPU_32/CheckpointFiles/
+=================================================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = support_right.shp
+=================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = support_left.shp
+=================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = punch.shp
+=================================
+
+==================== beam.conf =============
+[WARNING, read_conf_rockable] The key 'tmax' is skipped.
+[WARNING, read_conf_rockable] 'dt' is being overridden by the value defined in the rockable configuration file.
+[WARNING, read_conf_rockable] The key 'interVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'interConf' is skipped.
+[WARNING, read_conf_rockable] The key 'DVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'dVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'gravity' is skipped.
+[WARNING, read_conf_rockable] The key 'forceLaw' is skipped.
+[WARNING, read_conf_rockable] The key 'knContact' is skipped.
+[WARNING, read_conf_rockable] The key 'knContact' is skipped.
+Rockable reader  = 0 drivers - 400000 particles - 0 interactions - 11 warnings not displayed.
+Domain bounds    = (-2.0120038725e+01,-1.1122486777e+00,-6.6258663737e-02)-(2.0117062523e+01,1.1176813442e+00,1.0067814377e+01)
+Particles        = 400000
+Domain XForm     = {(1.0000000000e+00,0.0000000000e+00,0.0000000000e+00),(0.0000000000e+00,1.0000000000e+00,0.0000000000e+00),(0.0000000000e+00,0.0000000000e+00,1.0000000000e+00)}
+Domain bounds    = (-2.0533333333e+01,-1.0000000000e+00,-2.4334333323e+00)-(2.0800000000e+01,1.0000000000e+00,1.2566566668e+01)
+Domain size      = 4.1333333333e+01,2.0000000000e+00,1.5000000000e+01
+Periodicity      = [false,true,false]
+Real size        = 4.1333333333e+01,2.0000000000e+00,1.5000000000e+01
+Cell size        = 3.3333333333e-01
+Grid dimensions  = 124,6,45 (33480 cells)
+=====================================================
+======= Simulation Domain =======
+bounds    = (-20.53333333,-1,-2.433433332)-(20.8,63,12.56656667)
+dom size  = 41.33333333,64,15
+grid      = 124,192,45
+cell size = 0.3333333333
+grid size = 41.33333333,64,15
+periodic  = false , true , false
+mirror    = 
+xform     = {(1,0,0),(0,1,0),(0,0,1)} (identity)
+inv_xform = {(1,0,0),(0,1,0),(0,0,1)}
+scale     = 1 / 1
+=================================
+
+
+==================== Driver Configuraions =======================
+===== Summary
+Drivers Stats: 3 drivers (Cylinders: 0, Surfaces: 0, Balls: 0, RShapeDrivers: 3)
+===== List Of Drivers
++-------------+---------------+---------------+---------------+
+| Index       | 0             | 1             | 2             |
+| Type        | RShapeDriver  | RShapeDriver  | RShapeDriver  |
+| Motion Type | STATIONARY    | STATIONARY    | LINEAR_MOTION |
+| Center      | 18,0,-1.0001  | -18,0,-1.0001 | 0,0,11        |
+| Velocity    | 0,0,0         | 0,0,0         | 0,0,0         |
+| AngVel      | 0,0,0         | 0,0,0         | 0,0,0         |
+| Radius      | -             | -             | -             |
+| Axis        | -             | -             | -             |
+| Offset      | -             | -             | -             |
+| Normal      | -             | -             | -             |
+| Name        | support_right | support_left  | punch         |
++-------------+---------------+---------------+---------------+
+=================================================================
+Write shapes into: W20K_SLAB_CPU_32/CheckpointFiles/RestartShapeFile.shp
+========= Performance ===========
+Particles        = 12,800,000
+Cells            = 1,071,360
+MPI Processes    = 192
+OMP threads      = 8
+MPI x OMP        = 1,536
+Cells / MPI Proc = 5,580
+Cells / Thread   = 697
+Part. / MPI Proc = 66,666
+Part. / Thread   = 8,333
+=================================
+
+load_balance_slab: axis y, 192 layers on 192 ranks, estimated imbalance 0.0190577405
+P00000 : (0,0,0)-(124,1,45) : shape = 124,1,45
+P00001 : (0,1,0)-(124,2,45) : shape = 124,1,45
+P00002 : (0,2,0)-(124,3,45) : shape = 124,1,45
+P00003 : (0,3,0)-(124,4,45) : shape = 124,1,45
+P00004 : (0,4,0)-(124,5,45) : shape = 124,1,45
+P00005 : (0,5,0)-(124,6,45) : shape = 124,1,45
+P00006 : (0,6,0)-(124,7,45) : shape = 124,1,45
+P00007 : (0,7,0)-(124,8,45) : shape = 124,1,45
+P00008 : (0,8,0)-(124,9,45) : shape = 124,1,45
+P00009 : (0,9,0)-(124,10,45) : shape = 124,1,45
+P00010 : (0,10,0)-(124,11,45) : shape = 124,1,45
+P00011 : (0,11,0)-(124,12,45) : shape = 124,1,45
+P00012 : (0,12,0)-(124,13,45) : shape = 124,1,45
+P00013 : (0,13,0)-(124,14,45) : shape = 124,1,45
+P00014 : (0,14,0)-(124,15,45) : shape = 124,1,45
+P00015 : (0,15,0)-(124,16,45) : shape = 124,1,45
+P00016 : (0,16,0)-(124,17,45) : shape = 124,1,45
+P00017 : (0,17,0)-(124,18,45) : shape = 124,1,45
+P00018 : (0,18,0)-(124,19,45) : shape = 124,1,45
+P00019 : (0,19,0)-(124,20,45) : shape = 124,1,45
+P00020 : (0,20,0)-(124,21,45) : shape = 124,1,45
+P00021 : (0,21,0)-(124,22,45) : shape = 124,1,45
+P00022 : (0,22,0)-(124,23,45) : shape = 124,1,45
+P00024 : (0,24,0)-(124,25,45) : shape = 124,1,45
+P00023 : (0,23,0)-(124,24,45) : shape = 124,1,45
+P00025 : (0,25,0)-(124,26,45) : shape = 124,1,45
+P00026 : (0,26,0)-(124,27,45) : shape = 124,1,45
+P00027 : (0,27,0)-(124,28,45) : shape = 124,1,45
+P00028 : (0,28,0)-(124,29,45) : shape = 124,1,45
+P00029 : (0,29,0)-(124,30,45) : shape = 124,1,45
+P00030 : (0,30,0)-(124,31,45) : shape = 124,1,45
+P00031 : (0,31,0)-(124,32,45) : shape = 124,1,45
+P00032 : (0,32,0)-(124,33,45) : shape = 124,1,45
+P00033 : (0,33,0)-(124,34,45) : shape = 124,1,45
+P00034 : (0,34,0)-(124,35,45) : shape = 124,1,45
+P00035 : (0,35,0)-(124,36,45) : shape = 124,1,45
+P00036 : (0,36,0)-(124,37,45) : shape = 124,1,45
+P00037 : (0,37,0)-(124,38,45) : shape = 124,1,45
+P00038 : (0,38,0)-(124,39,45) : shape = 124,1,45
+P00039 : (0,39,0)-(124,40,45) : shape = 124,1,45
+P00040 : (0,40,0)-(124,41,45) : shape = 124,1,45
+P00041 : (0,41,0)-(124,42,45) : shape = 124,1,45
+P00042 : (0,42,0)-(124,43,45) : shape = 124,1,45
+P00043 : (0,43,0)-(124,44,45) : shape = 124,1,45
+P00044 : (0,44,0)-(124,45,45) : shape = 124,1,45
+P00045 : (0,45,0)-(124,46,45) : shape = 124,1,45
+P00046 : (0,46,0)-(124,47,45) : shape = 124,1,45
+P00047 : (0,47,0)-(124,48,45) : shape = 124,1,45
+P00048 : (0,48,0)-(124,49,45) : shape = 124,1,45
+P00049 : (0,49,0)-(124,50,45) : shape = 124,1,45
+P00050 : (0,50,0)-(124,51,45) : shape = 124,1,45
+P00051 : (0,51,0)-(124,52,45) : shape = 124,1,45
+P00052 : (0,52,0)-(124,53,45) : shape = 124,1,45
+P00053 : (0,53,0)-(124,54,45) : shape = 124,1,45
+P00054 : (0,54,0)-(124,55,45) : shape = 124,1,45
+P00055 : (0,55,0)-(124,56,45) : shape = 124,1,45
+P00056 : (0,56,0)-(124,57,45) : shape = 124,1,45
+P00057 : (0,57,0)-(124,58,45) : shape = 124,1,45
+P00058 : (0,58,0)-(124,59,45) : shape = 124,1,45
+P00059 : (0,59,0)-(124,60,45) : shape = 124,1,45
+P00060 : (0,60,0)-(124,61,45) : shape = 124,1,45
+P00061 : (0,61,0)-(124,62,45) : shape = 124,1,45
+P00062 : (0,62,0)-(124,63,45) : shape = 124,1,45
+P00063 : (0,63,0)-(124,64,45) : shape = 124,1,45
+P00064 : (0,64,0)-(124,65,45) : shape = 124,1,45
+P00065 : (0,65,0)-(124,66,45) : shape = 124,1,45
+P00066 : (0,66,0)-(124,67,45) : shape = 124,1,45
+P00067 : (0,67,0)-(124,68,45) : shape = 124,1,45
+P00068 : (0,68,0)-(124,69,45) : shape = 124,1,45
+P00069 : (0,69,0)-(124,70,45) : shape = 124,1,45
+P00070 : (0,70,0)-(124,71,45) : shape = 124,1,45
+P00071 : (0,71,0)-(124,72,45) : shape = 124,1,45
+P00072 : (0,72,0)-(124,73,45) : shape = 124,1,45
+P00073 : (0,73,0)-(124,74,45) : shape = 124,1,45
+P00074 : (0,74,0)-(124,75,45) : shape = 124,1,45
+P00075 : (0,75,0)-(124,76,45) : shape = 124,1,45
+P00076 : (0,76,0)-(124,77,45) : shape = 124,1,45
+P00077 : (0,77,0)-(124,78,45) : shape = 124,1,45
+P00078 : (0,78,0)-(124,79,45) : shape = 124,1,45
+P00079 : (0,79,0)-(124,80,45) : shape = 124,1,45
+P00080 : (0,80,0)-(124,81,45) : shape = 124,1,45
+P00081 : (0,81,0)-(124,82,45) : shape = 124,1,45
+P00082 : (0,82,0)-(124,83,45) : shape = 124,1,45
+P00083 : (0,83,0)-(124,84,45) : shape = 124,1,45
+P00084 : (0,84,0)-(124,85,45) : shape = 124,1,45
+P00085 : (0,85,0)-(124,86,45) : shape = 124,1,45
+P00086 : (0,86,0)-(124,87,45) : shape = 124,1,45
+P00087 : (0,87,0)-(124,88,45) : shape = 124,1,45
+P00088 : (0,88,0)-(124,89,45) : shape = 124,1,45
+P00089 : (0,89,0)-(124,90,45) : shape = 124,1,45
+P00090 : (0,90,0)-(124,91,45) : shape = 124,1,45
+P00091 : (0,91,0)-(124,92,45) : shape = 124,1,45
+P00092 : (0,92,0)-(124,93,45) : shape = 124,1,45
+P00093 : (0,93,0)-(124,94,45) : shape = 124,1,45
+P00094 : (0,94,0)-(124,95,45) : shape = 124,1,45
+P00095 : (0,95,0)-(124,96,45) : shape = 124,1,45
+P00096 : (0,96,0)-(124,97,45) : shape = 124,1,45
+P00097 : (0,97,0)-(124,98,45) : shape = 124,1,45
+P00098 : (0,98,0)-(124,99,45) : shape = 124,1,45
+P00099 : (0,99,0)-(124,100,45) : shape = 124,1,45
+P00100 : (0,100,0)-(124,101,45) : shape = 124,1,45
+P00101 : (0,101,0)-(124,102,45) : shape = 124,1,45
+P00102 : (0,102,0)-(124,103,45) : shape = 124,1,45
+P00103 : (0,103,0)-(124,104,45) : shape = 124,1,45
+P00104 : (0,104,0)-(124,105,45) : shape = 124,1,45
+P00105 : (0,105,0)-(124,106,45) : shape = 124,1,45
+P00106 : (0,106,0)-(124,107,45) : shape = 124,1,45
+P00107 : (0,107,0)-(124,108,45) : shape = 124,1,45
+P00108 : (0,108,0)-(124,109,45) : shape = 124,1,45
+P00109 : (0,109,0)-(124,110,45) : shape = 124,1,45
+P00110 : (0,110,0)-(124,111,45) : shape = 124,1,45
+P00111 : (0,111,0)-(124,112,45) : shape = 124,1,45
+P00112 : (0,112,0)-(124,113,45) : shape = 124,1,45
+P00113 : (0,113,0)-(124,114,45) : shape = 124,1,45
+P00114 : (0,114,0)-(124,115,45) : shape = 124,1,45
+P00115 : (0,115,0)-(124,116,45) : shape = 124,1,45
+P00116 : (0,116,0)-(124,117,45) : shape = 124,1,45
+P00117 : (0,117,0)-(124,118,45) : shape = 124,1,45
+P00118 : (0,118,0)-(124,119,45) : shape = 124,1,45
+P00119 : (0,119,0)-(124,120,45) : shape = 124,1,45
+P00120 : (0,120,0)-(124,121,45) : shape = 124,1,45
+P00121 : (0,121,0)-(124,122,45) : shape = 124,1,45
+P00122 : (0,122,0)-(124,123,45) : shape = 124,1,45
+P00123 : (0,123,0)-(124,124,45) : shape = 124,1,45
+P00124 : (0,124,0)-(124,125,45) : shape = 124,1,45
+P00125 : (0,125,0)-(124,126,45) : shape = 124,1,45
+P00126 : (0,126,0)-(124,127,45) : shape = 124,1,45
+P00127 : (0,127,0)-(124,128,45) : shape = 124,1,45
+P00128 : (0,128,0)-(124,129,45) : shape = 124,1,45
+P00129 : (0,129,0)-(124,130,45) : shape = 124,1,45
+P00130 : (0,130,0)-(124,131,45) : shape = 124,1,45
+P00131 : (0,131,0)-(124,132,45) : shape = 124,1,45
+P00132 : (0,132,0)-(124,133,45) : shape = 124,1,45
+P00133 : (0,133,0)-(124,134,45) : shape = 124,1,45
+P00134 : (0,134,0)-(124,135,45) : shape = 124,1,45
+P00135 : (0,135,0)-(124,136,45) : shape = 124,1,45
+P00136 : (0,136,0)-(124,137,45) : shape = 124,1,45
+P00137 : (0,137,0)-(124,138,45) : shape = 124,1,45
+P00138 : (0,138,0)-(124,139,45) : shape = 124,1,45
+P00139 : (0,139,0)-(124,140,45) : shape = 124,1,45
+P00140 : (0,140,0)-(124,141,45) : shape = 124,1,45
+P00141 : (0,141,0)-(124,142,45) : shape = 124,1,45
+P00142 : (0,142,0)-(124,143,45) : shape = 124,1,45
+P00143 : (0,143,0)-(124,144,45) : shape = 124,1,45
+P00144 : (0,144,0)-(124,145,45) : shape = 124,1,45
+P00145 : (0,145,0)-(124,146,45) : shape = 124,1,45
+P00146 : (0,146,0)-(124,147,45) : shape = 124,1,45
+P00147 : (0,147,0)-(124,148,45) : shape = 124,1,45
+P00148 : (0,148,0)-(124,149,45) : shape = 124,1,45
+P00149 : (0,149,0)-(124,150,45) : shape = 124,1,45
+P00150 : (0,150,0)-(124,151,45) : shape = 124,1,45
+P00151 : (0,151,0)-(124,152,45) : shape = 124,1,45
+P00152 : (0,152,0)-(124,153,45) : shape = 124,1,45
+P00153 : (0,153,0)-(124,154,45) : shape = 124,1,45
+P00154 : (0,154,0)-(124,155,45) : shape = 124,1,45
+P00155 : (0,155,0)-(124,156,45) : shape = 124,1,45
+P00156 : (0,156,0)-(124,157,45) : shape = 124,1,45
+P00157 : (0,157,0)-(124,158,45) : shape = 124,1,45
+P00158 : (0,158,0)-(124,159,45) : shape = 124,1,45
+P00159 : (0,159,0)-(124,160,45) : shape = 124,1,45
+P00160 : (0,160,0)-(124,161,45) : shape = 124,1,45
+P00161 : (0,161,0)-(124,162,45) : shape = 124,1,45
+P00162 : (0,162,0)-(124,163,45) : shape = 124,1,45
+P00163 : (0,163,0)-(124,164,45) : shape = 124,1,45
+P00164 : (0,164,0)-(124,165,45) : shape = 124,1,45
+P00165 : (0,165,0)-(124,166,45) : shape = 124,1,45
+P00166 : (0,166,0)-(124,167,45) : shape = 124,1,45
+P00167 : (0,167,0)-(124,168,45) : shape = 124,1,45
+P00168 : (0,168,0)-(124,169,45) : shape = 124,1,45
+P00169 : (0,169,0)-(124,170,45) : shape = 124,1,45
+P00170 : (0,170,0)-(124,171,45) : shape = 124,1,45
+P00171 : (0,171,0)-(124,172,45) : shape = 124,1,45
+P00172 : (0,172,0)-(124,173,45) : shape = 124,1,45
+P00173 : (0,173,0)-(124,174,45) : shape = 124,1,45
+P00174 : (0,174,0)-(124,175,45) : shape = 124,1,45
+P00175 : (0,175,0)-(124,176,45) : shape = 124,1,45
+P00176 : (0,176,0)-(124,177,45) : shape = 124,1,45
+P00177 : (0,177,0)-(124,178,45) : shape = 124,1,45
+P00178 : (0,178,0)-(124,179,45) : shape = 124,1,45
+P00179 : (0,179,0)-(124,180,45) : shape = 124,1,45
+P00180 : (0,180,0)-(124,181,45) : shape = 124,1,45
+P00181 : (0,181,0)-(124,182,45) : shape = 124,1,45
+P00182 : (0,182,0)-(124,183,45) : shape = 124,1,45
+P00183 : (0,183,0)-(124,184,45) : shape = 124,1,45
+P00184 : (0,184,0)-(124,185,45) : shape = 124,1,45
+P00185 : (0,185,0)-(124,186,45) : shape = 124,1,45
+P00186 : (0,186,0)-(124,187,45) : shape = 124,1,45
+P00187 : (0,187,0)-(124,188,45) : shape = 124,1,45
+P00188 : (0,188,0)-(124,189,45) : shape = 124,1,45
+P00189 : (0,189,0)-(124,190,45) : shape = 124,1,45
+P00190 : (0,190,0)-(124,191,45) : shape = 124,1,45
+P00191 : (0,191,0)-(124,192,45) : shape = 124,1,45
+==================================
+Stick polyhedra ... 
+=====================================================
+* Type of interaction      = active / total / ghost
+* Number of interactions   = 424076780 / 617511874 / 142823640
+* Vertex - Vertex          = 0 / 52138469 / 14068200
+* Vertex - Edge            = 0 / 113165173 / 29182640
+* Vertex - Face            = 0 / 14125310 / 3584128
+* Edge   - Edge            = 0 / 13985278 / 3554464
+* Vertex - Cylinder        = 0 / 0 / 0
+* Vertex - Surface         = 0 / 0 / 0
+* Vertex - Ball            = 0 / 0 / 0
+* Vertex - Vertex (Driver) = 0 / 0 / 0
+* Vertex - Edge (Driver)   = 0 / 17856 / 0
+* Vertex - Face (Driver)   = 0 / 0 / 0
+* Edge   - Edge (Driver)   = 0 / 3008 / 0
+* Edge (Driver) - Vertex   = 0 / 0 / 0
+* Face (Driver) - Vertex   = 0 / 0 / 0
+* Vertice - Vertex (Stick) = 424076780 / 424076780 / 92434208
+=====================================================
+[check_dt_critical] The time step is correctly defined, dt_critical: 0.000060
+     Step     Time          Particles  Mv/Ext/Imb.       |dn|  avg. act. I     avg. I   avg. Ec   avg. Erot     Volume       Mass  Throughput    Interfaces
+        0  0.000000e+00      12800000               0.000e+00       33.131     63.354  0.000e+00  0.000e+00  3.968e+04  6.499e+01  0.0000e+00      82311774
+Write paraview W20K_SLAB_CPU_32/ParaviewOutputFiles/exadem_0000000000
+Write paraview W20K_SLAB_CPU_32/ParaviewOutputFiles/interface_0000000000
+        1  1.000000e-06      12800000               0.000e+00       33.131     63.354  4.698e-32  1.044e-29  3.968e+04  6.499e+01  0.0000e+00      82311774
+      500  5.000000e-04      12800000               4.676e-05       33.662     63.360  4.174e-10  1.081e-10  3.968e+04  6.499e+01  1.0284e+08      82310270
+     1000  1.000000e-03      12800000               7.782e-05       34.662     63.391  1.481e-09  2.396e-09  3.968e+04  6.499e+01  1.0286e+08      82303692
+     1500  1.500000e-03      12800000               1.054e-04       35.214     63.433  3.605e-09  1.250e-09  3.968e+04  6.499e+01  1.0075e+08      82294652
+     2000  2.000000e-03      12800000               1.336e-04       35.700     63.482  8.165e-09  4.046e-10  3.968e+04  6.499e+01  9.8896e+07      82283790
+     2500  2.500000e-03      12800000               1.552e-04       35.577     63.541  1.642e-08  5.808e-10  3.968e+04  6.499e+01  9.8963e+07      82270819
+     3000  3.000000e-03      12800000               1.722e-04       35.542     63.605  2.840e-08  5.963e-10  3.968e+04  6.499e+01  9.6769e+07      82257302
+     3500  3.500000e-03      12800000               1.783e-04       35.555     63.668  4.409e-08  7.557e-10  3.968e+04  6.499e+01  9.8899e+07      82244184
+     4000  4.000000e-03      12800000               1.801e-04       35.547     63.727  6.330e-08  8.534e-10  3.968e+04  6.499e+01  9.8955e+07      82232133
+     4500  4.500000e-03      12800000               1.781e-04       35.509     63.773  8.595e-08  1.126e-09  3.968e+04  6.499e+01  9.5606e+07      82222516
+     5000  5.000000e-03      12800000               1.731e-04       35.479     63.817  1.112e-07  1.505e-09  3.968e+04  6.499e+01  9.8708e+07      82213015
+     5500  5.500000e-03      12800000               1.642e-04       35.488     63.865  1.371e-07  1.897e-09  3.968e+04  6.499e+01  9.8662e+07      82202446
+     6000  6.000000e-03      12800000               1.525e-04       35.539     63.923  1.606e-07  2.141e-09  3.968e+04  6.499e+01  9.9433e+07      82189504
+     6500  6.500000e-03      12800000               1.391e-04       35.645     63.991  1.794e-07  2.182e-09  3.968e+04  6.499e+01  9.8331e+07      82174416
+     7000  7.000000e-03      12800000               1.234e-04       35.649     64.082  1.922e-07  1.976e-09  3.968e+04  6.499e+01  9.7841e+07      82154316
+     7500  7.500000e-03      12800000               1.058e-04       35.641     64.191  1.990e-07  1.617e-09  3.968e+04  6.499e+01  9.9111e+07      82130370
+     8000  8.000000e-03      12800000               8.631e-05       35.646     64.309  2.004e-07  1.235e-09  3.968e+04  6.499e+01  9.5718e+07      82103664
+     8500  8.500000e-03      12800000               6.706e-05       35.655     64.419  1.976e-07  8.843e-10  3.968e+04  6.499e+01  9.7839e+07      82078288
+     9000  9.000000e-03      12800000               4.777e-05       35.653     64.516  1.925e-07  5.966e-10  3.968e+04  6.499e+01  9.8016e+07      82055108
+     9500  9.500000e-03      12800000               3.062e-05       35.637     64.592  1.867e-07  3.685e-10  3.968e+04  6.499e+01  9.8004e+07      82036649
+    10000  1.000000e-02      12800000               3.395e-05       35.672     64.651  1.790e-07  4.608e-10  3.968e+04  6.499e+01  9.8322e+07      82022767
+    10500  1.050000e-02      12800000               7.248e-05       35.798     64.709  1.657e-07  5.554e-10  3.968e+04  6.499e+01  9.9415e+07      82009541
+    11000  1.100000e-02      12800000               1.026e-04       35.956     64.805  1.447e-07  5.511e-10  3.968e+04  6.499e+01  9.8174e+07      81988896
+    11500  1.150000e-02      12800000               1.402e-04       36.020     64.961  1.167e-07  9.082e-10  3.968e+04  6.499e+01  9.7414e+07      81954513
+    12000  1.200000e-02      12800000               1.778e-04       36.103     65.170  8.659e-08  1.274e-09  3.968e+04  6.499e+01  9.7980e+07      81907518
+    12500  1.250000e-02      12800000               2.005e-04       36.224     65.367  6.017e-08  1.253e-09  3.968e+04  6.499e+01  9.7065e+07      81862812
+    13000  1.300000e-02      12800000               2.055e-04       36.363     65.498  4.328e-08  1.063e-09  3.968e+04  6.499e+01  9.7297e+07      81832885
+    13500  1.350000e-02      12800000               1.989e-04       36.460     65.563  3.842e-08  1.154e-09  3.968e+04  6.499e+01  9.6416e+07      81818266
+    14000  1.400000e-02      12800000               1.849e-04       36.518     65.609  4.373e-08  1.408e-09  3.968e+04  6.499e+01  9.4459e+07      81807741
+    14500  1.450000e-02      12800000               1.645e-04       36.553     65.694  5.242e-08  1.714e-09  3.968e+04  6.499e+01  9.6508e+07      81787429
+    15000  1.500000e-02      12800000               1.386e-04       36.593     65.884  5.601e-08  1.928e-09  3.968e+04  6.499e+01  9.6593e+07      81741374
+    15500  1.550000e-02      12800000               1.110e-04       36.639     66.144  5.002e-08  1.952e-09  3.968e+04  6.499e+01  9.5834e+07      81678911
+    16000  1.600000e-02      12800000               1.216e-04       36.663     66.427  3.722e-08  1.893e-09  3.968e+04  6.499e+01  9.5819e+07      81610965
+    16500  1.650000e-02      12800000               1.488e-04       36.638     66.706  2.494e-08  2.086e-09  3.968e+04  6.499e+01  9.4335e+07      81543637
+    17000  1.700000e-02      12800000               1.795e-04       36.579     66.983  1.952e-08  4.343e-09  3.968e+04  6.499e+01  9.4947e+07      81478665
+    17500  1.750000e-02      12800000               2.126e-04       36.524     67.373  4.010e-08  1.389e-08  3.968e+04  6.499e+01  9.4645e+07      81392321
+    18000  1.800000e-02      12800000               2.537e-04       36.528     67.813  8.663e-08  1.545e-08  3.968e+04  6.499e+01  9.3196e+07      81294471
+    18500  1.850000e-02      12800000  m            2.768e-04       36.325     67.904  1.474e-07  1.688e-08  3.968e+04  6.499e+01  9.3352e+07      81196677
+    19000  1.900000e-02      12800000               2.598e-04       36.775     68.223  2.215e-07  1.457e-08  3.968e+04  6.499e+01  9.5097e+07      81126311
+    19500  1.950000e-02      12800000               2.151e-04       37.533     68.418  2.905e-07  1.165e-08  3.968e+04  6.499e+01  9.5633e+07      81083640
+    20000  2.000000e-02      12800000               1.657e-04       37.890     68.546  3.410e-07  9.104e-09  3.968e+04  6.499e+01  9.6079e+07      81055906
+
+Profiling .........................................  tot. time  ( GPU )   avginb  maxinb     count  percent
+sim ...............................................  2.661e+06            0.000   0.000         1  100.00%
+  message
+  hw_device_init
+    mpi_comm_world
+    init_cuda
+  global
+  update_ghost_config
+  io_config
+  drivers
+    init_drivers
+    setup_drivers
+      register_rshape
+      register_rshape
+      register_rshape
+    backup_drivers
+    driver_vertices
+  domain
+  grid_flavor_dem_fragmentation
+  particle_regions
+  input_data ......................................  4.516e+03            0.006   0.006         1   0.17%
+    read_conf_rockable ............................  3.214e+03            0.098   0.098         1   0.12%
+    density_from_shape
+    inertia_from_shape
+    set_velocity
+    dem_cost_model
+    load_balance_rcb ..............................  3.628e+02            0.012   0.012         1   0.01%
+    migrate_cell_particles ........................  8.178e+02            0.059   0.059         1   0.03%
+    replicate_domain
+    multimat_contact_params
+    drivers_contact_params
+    inner_bond_params
+  check_input_data
+    update_traversals
+    check_homothety
+    check_group_completeness
+  init_rcut_max
+    dem_rcut_max
+    nbh_dist
+    check_rcut
+  grid_memory_compact
+  print_domain
+  print_drivers
+  driver_extractor_summary
+  write_shape_file
+  performance_adviser .............................  4.444e+02            0.008   0.008         1   0.02%
+  first_iteration .................................  2.509e+04            0.000   0.000         1   0.94%
+    init_particles ................................  1.443e+03            0.122   0.122         1   0.05%
+      move_particles
+      extend_domain
+      load_balance
+        dem_cost_model
+        load_balance_slab
+      migrate_particles
+        migrate_cell_particles_interaction_opt
+        rebuild_amr
+        backup_dem
+      ghost_full_update
+        dem_ghost_comm_scheme
+        ghost_update_all
+        update_traversals
+        compute_all_vertices
+          compute_vertices
+          driver_vertices
+      grid_memory_compact
+      grid_rshape_driver
+      init_update_particle_neighbors ..............  1.233e+03            0.157   0.157         1   0.05%
+        amr_grid_pairs
+        check_polyhedra_cell_size
+        chunk_neighbors_contact
+        prepro_fragmentation
+          stick_polyhedra
+        nbh_polyhedron
+        update_persistent_interactions
+        update_interaction_ghost ..................  5.027e+02            0.394   0.394         1   0.02%
+        classify_interactions
+        update_interfaces
+        stats_interactions
+    reset_force_moment
+    compute_force .................................  1.108e+04            0.039   0.039         1   0.42%
+      contact_multimat_polyhedron .................  1.101e+04            0.040   0.040         1   0.41%
+      inner_bond_polyhedron
+    dt_critical
+      min_mass
+      check_dt_critical
+    simulation_state
+    print_simulation_state
+    dump_data_paraview ............................  1.228e+04            0.000   0.000         1   0.46%
+      timestep_paraview_file
+      message
+      message
+      particle_write_paraview_generic .............  1.123e+04            0.093   0.093         1   0.42%
+        write_paraview_polyhedra_pvtu .............  4.583e+03            0.130   0.130         1   0.17%
+        write_paraview_obb_particles ..............  1.218e+03            0.324   0.324         1   0.05%
+        timestep_paraview_file
+        message
+        message
+        write_paraview_interfaces .................  5.433e+03            0.190   0.190         1   0.20%
+      paraview_driver .............................  1.049e+03            0.842   0.842         1   0.04%
+      contact_network_paraview
+        timestep_paraview_file
+        dump_contact_network
+    next_time_step
+  loop ............................................  2.631e+06            0.000   0.000         1  98.87% / 100.00%
+    start_iteration ...............................  3.476e+02            0.838  29.986     20000   0.01% /  0.01%
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      trigger_thermo_state
+        boolean_or
+        boolean_or
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      boolean_or
+    scheme ........................................  2.619e+06            0.021   4.687     20000  98.45% / 99.57%
+      combined_compute_prolog .....................  5.818e+03            0.222  11.547     20000   0.22% /  0.22%
+      push_f_v_r_driver
+      push_f_v_driver
+      push_av_to_quat_driver
+      check_and_update_particles ..................  7.288e+05            0.186   1.584     20000  27.39% / 27.71%
+        trigger_move_particles ....................  4.638e+05            0.291   1.703     20000  17.43% / 17.63%
+          evaluate_particle_displ .................  4.349e+05            0.331  20.688     20000  16.34% / 16.53%
+            vertex_displ_over .....................  2.885e+05            0.479   2.047     20000  10.84% / 10.97%
+            apply_interface_fracture_criterion ....  1.229e+05            0.002   0.133     20000   4.62% /  4.67%
+            interface_updater .....................  1.234e+03            0.963  119.232     19083   0.05% /  0.05%
+              broken_interface_friction_updater ...  1.179e+03            1.002  121.560     19083   0.04% /  0.04%
+            add_broken_interface_ghost_contacts ...  1.022e+04            1.457  160.199     20000   0.38% /  0.39%
+            add_broken_interface_contacts .........  1.183e+04            1.932  33.130     20000   0.44% /  0.45%
+            boolean_or
+          driver_displ_over .......................  2.887e+04            0.346   1.656     20000   1.09% /  1.10%
+          boolean_or
+        boolean_or
+        update_particles_full .....................  1.496e+03            0.097   0.097         1   0.06% /  0.06%
+          backup_drivers
+          particle_generator
+            message
+            check_homothety
+          update_particles_full_body ..............  1.486e+03            0.100   0.100         1   0.06% /  0.06%
+            compress_data
+              unclassify_interactions
+              compress_interaction
+              interaction_consistency_checker
+                check_consistency_grid_classifier
+            move_particles_interaction_opt
+            trigger_load_balance
+              trigger_lb_tmp
+                nth_timestep
+              extend_domain
+              boolean_or
+            load_balancing_if_triggered
+              load_balance
+                dem_cost_model
+                load_balance_slab
+              grid_rshape_driver
+            parallel_update_particles .............  1.126e+03            0.129   0.129         1   0.04% /  0.04%
+              migrate_particles
+                migrate_cell_particles_interaction_opt
+                rebuild_amr
+                backup_dem
+              ghost_full_update
+                dem_ghost_comm_scheme
+                ghost_update_all
+                update_traversals
+                compute_all_vertices
+                  compute_vertices
+                  driver_vertices
+              grid_memory_compact
+              grid_rshape_driver
+              update_particle_neighbors ...........  9.708e+02            0.151   0.151         1   0.04% /  0.04%
+                amr_grid_pairs
+                check_polyhedra_cell_size
+                chunk_neighbors_impl ..............  9.554e+02            0.153   0.153         1   0.04% /  0.04%
+                  chunk_neighbors_contact
+                  update_persistent_interactions
+                  nbh_polyhedron ..................  2.729e+02            0.752   0.752         1   0.01% /  0.01%
+                  update_interaction_ghost ........  3.349e+02            0.429   0.429         1   0.01% /  0.01%
+                  classify_interactions
+                  update_interfaces
+        update_particles_fast .....................  2.632e+05            0.063   1.272     19999   9.89% / 10.01%
+          update_particles_fast_body ..............  2.632e+05            0.063   1.272     19999   9.89% / 10.00%
+            ghost_update_rq .......................  8.554e+04            0.158   2.791     19999   3.21% /  3.25%
+            compute_vertices ......................  1.772e+05            0.055   1.211     19999   6.66% /  6.73%
+            driver_vertices .......................  3.244e+02            0.939  41.439     19999   0.01% /  0.01%
+        lb_event_counter
+      reset_force_driver
+      reset_force_moment ..........................  4.289e+03            0.270   9.469     20000   0.16% /  0.16%
+      compute_force ...............................  1.869e+06            0.144   2.738     20000  70.24% / 71.04%
+        contact_multimat_polyhedron ...............  5.858e+05            0.459   1.499     20000  22.01% / 22.27%
+        inner_bond_polyhedron .....................  1.283e+06            0.116   3.592     20000  48.22% / 48.77%
+      update_stress_tensor
+        compute_stress_tensor
+          reset_stress
+          stress_tensor
+          set_div_stress_v
+      force_to_accel ..............................  2.241e+03            0.354  95.938     20000   0.08% /  0.09%
+      force_to_accel_driver
+      push_f_v_driver
+      combined_compute_epilog .....................  8.625e+03            0.274  120.626     20000   0.32% /  0.33%
+    end_iteration .................................  8.743e+03            1.063  59.020     20000   0.33% /  0.33%
+      thermo_state_if_triggered ...................  8.393e+03            0.032   0.041        41   0.32% /  0.32%
+        simulation_state ..........................  8.393e+03            0.032   0.041        41   0.32% /  0.32%
+      analyses_if_triggered
+      driver_extractor_if_triggered
+        driver_extractor_require_force_moment
+        trigger_driver_force_moment
+          compute_driver_force_moment
+        driver_extractor
+      dump_data_if_triggered
+        cleanup_before_dump
+          extend_domain
+          load_balance
+            dem_cost_model
+            load_balance_slab
+          update_particles_full_body
+            compress_data
+              unclassify_interactions
+              compress_interaction
+              interaction_consistency_checker
+                check_consistency_grid_classifier
+            move_particles_interaction_opt
+            trigger_load_balance
+              trigger_lb_tmp
+                nth_timestep
+              extend_domain
+              boolean_or
+            load_balancing_if_triggered
+              load_balance
+                dem_cost_model
+                load_balance_slab
+              grid_rshape_driver
+            parallel_update_particles
+              migrate_particles
+                migrate_cell_particles_interaction_opt
+                rebuild_amr
+                backup_dem
+              ghost_full_update
+                dem_ghost_comm_scheme
+                ghost_update_all
+                update_traversals
+                compute_all_vertices
+                  compute_vertices
+                  driver_vertices
+              grid_memory_compact
+              grid_rshape_driver
+              update_particle_neighbors
+                amr_grid_pairs
+                check_polyhedra_cell_size
+                chunk_neighbors_impl
+                  chunk_neighbors_contact
+                  update_persistent_interactions
+                  nbh_polyhedron
+                  update_interaction_ghost
+                  classify_interactions
+                  update_interfaces
+        dump_data_particles
+          timestep_paraview_file
+          message
+          message
+          compress_data
+            unclassify_interactions
+            compress_interaction
+            interaction_consistency_checker
+              check_consistency_grid_classifier
+          stats_interactions
+          write_dump_particle_fragmentation
+          write_op_drivers
+          dump_drivers
+          chunk_neighbors_impl
+            chunk_neighbors_contact
+            update_persistent_interactions
+            nbh_polyhedron
+            update_interaction_ghost
+            classify_interactions
+            update_interfaces
+      dump_paraview_if_triggered
+        dump_data_paraview
+          timestep_paraview_file
+          message
+          message
+          particle_write_paraview_generic
+            write_paraview_polyhedra_pvtu
+            write_paraview_obb_particles
+            timestep_paraview_file
+            message
+            message
+            write_paraview_interfaces
+          paraview_driver
+          contact_network_paraview
+            timestep_paraview_file
+            dump_contact_network
+      print_log_if_triggered
+        print_simulation_state
+      dump_thermo_if_triggered
+      dump_stress_tensor_if_triggered
+        domain_volume
+        avg_stress_tensor
+        write_stress_tensor
+    next_time_step
+    sim_continue
+  finalize_cuda
+==================================
+
+ 
+
+-----------------------------------------------------------
+
+
+
+CINES Job Report:
+ 
+----------------- 
+
+  o  Estimated energy consumption: 15271786 Joules 
+  (representing ~ 59% of the maximum nodes utilization)
