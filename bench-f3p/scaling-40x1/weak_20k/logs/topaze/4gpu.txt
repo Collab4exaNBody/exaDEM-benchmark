@@ -1,0 +1,1 @@
+salloc: error: Job submit/allocate failed: Job/step already completing or completed
