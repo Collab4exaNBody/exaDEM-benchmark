@@ -10,6 +10,12 @@ includes:
 
 trigger_dump_broken_interface: nop
 
+evaluate_interface_breakage:
+  rebind: { result: broken_interface }
+  body:
+    - apply_interface_fracture_criterion:
+       display: false # true
+
 io_tree:
   - io_config:
      dir_name: "N100K_CPU_HYB"

@@ -24,7 +24,7 @@ module list 2>&1
 # ---------- MPI ----------
 export MPICH_GPU_SUPPORT_ENABLED=1
 export MPICH_GPU_MANAGED_MEMORY_SUPPORT_ENABLED=1
-export ONIKA_UNIFIED_MEMORY=1
+export ONIKA_UNIFIED_MEMORY=0
 export HSA_XNACK=1
 export HSA_ENABLE_SDMA=0     # avoids an intermittent hang across nodes (profiles/mi250x_adastra.sh)
 
@@ -42,4 +42,4 @@ export LD_LIBRARY_PATH=${ROCM_PATH}/llvm/lib:${LD_LIBRARY_PATH}
 
 # ---------- run ----------
 srun --nodes=1 --ntasks=2 --ntasks-per-node=2 --cpus-per-task=24 --threads-per-core=1 \
-     --gpus-per-task=1 --gpu-bind=closest -- ${EXADEM} f3p2gpu-slab.msp --omp_num_threads 24 --profiling-summary
+     --gpus-per-task=1 --gpu-bind=closest -- ${EXADEM} f3p2gpu-slab.msp --omp_num_threads 24 --profiling-summary --plugin_db plugins-mi300a.db

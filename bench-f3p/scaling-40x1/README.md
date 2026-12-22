@@ -29,7 +29,7 @@ python3 make_scaling_runs.py --help
 |---|---|---|---|---|---|
 | topaze (`a100` / `milan`) | 4 A100 | 32 | 128 | 32 cœurs | 1, 4 |
 | adastra (`MI250` / `GENOA`) | 8 GCD | 8 | 192 | 24 cœurs | 1, 4, 8 |
-| mi250x (`MI250` / `GENOA`) | 8 GCD | 8 | 192 | 24 cœurs | 1, 4, 8 |
+| mi250x (`MI250` / `GENOA`) | 4 cartes MI250X (1 GPU = 1 carte = 2 GCD = 2 rangs) | 8 par rang | 192 | 48 cœurs | 1, 4 |
 | mi300a (`MI300` / `GENOA`) | 4 APU | 24 | 192 | 48 cœurs | 1, 4 |
 
 Sur les deux machines, l'équivalence vient de la même règle : un nœud GPU équivaut à un nœud CPU. On peut la changer avec `--cpu-cores-per-gpu`.
@@ -38,10 +38,10 @@ Sur les deux machines, l'équivalence vient de la même règle : un nœud GPU é
 
 Ces deux profils lancent les calculs comme `cas_test_plan_incline/weak_scaling.sh`. Chaque run est un job `<campagne>/batch/<machine>/<run>.sbatch`, et `commands_<machine>_*.sh` ne fait que les soumettre. Le job charge l'environnement de l'install (`install_mi250x` ou `install_mi300a`, chemin dans `MACHINES`), vérifie les bibliothèques avec `ldd` et écrit sa sortie dans `logs/<machine>/<run>.txt`, que lit `collect_scaling_runs.py`.
 
-Les runs GPU utilisent MPI GPU-aware (GTL) : `MPICH_GPU_SUPPORT_ENABLED=1`, `HSA_XNACK=1`, et `staging_buffer` reste à sa valeur par défaut (`false`), donc les `.msp` ne changent pas.
+Les runs GPU utilisent MPI GPU-aware (GTL) avec la mémoire managée : `MPICH_GPU_SUPPORT_ENABLED=1`, `MPICH_GPU_MANAGED_MEMORY_SUPPORT_ENABLED=1`, `HSA_XNACK=1`, et `staging_buffer` reste à sa valeur par défaut (`false`), donc les `.msp` ne changent pas. Chaque job passe `--plugin_db plugins-<machine>.db` : onika écrit son annuaire de plugins dans le dossier courant, et des jobs des deux installs lancés dans le même dossier mélangeaient sinon leurs chemins de plugins.
 
-- **mi250x** : un rang par GCD. La GTL plante sur la mémoire `hipMallocManaged` en intra-nœud ; l'install `install_mi250x` contient exaDEM et exaNBody modifiés (`m_receives` reçu dans un buffer hôte).
-- **mi300a** : un rang par APU, avec `ONIKA_UNIFIED_MEMORY=1` (onika modifié dans `install_mi300a`). Avec un seul rang, il n'y a pas d'échange MPI : le run garde la mémoire managée (`ONIKA_UNIFIED_MEMORY=0`).
+- **mi250x** : un GPU est une carte MI250X, soit 2 GCD et 2 rangs (`ranks_per_gpu=2`). La GTL plante sur la mémoire `hipMallocManaged` en intra-nœud ; les installs contiennent exaDEM et exaNBody modifiés (`m_receives` reçu dans un buffer hôte). Limites de temps par défaut : 4 h (weak) et 12 h (1 nœud).
+- **mi300a** : un rang par APU, mémoire managée (`ONIKA_UNIFIED_MEMORY=0`), avec le même correctif `m_receives` que mi250x. La mémoire unifiée (`ONIKA_UNIFIED_MEMORY=1`) n'est plus utilisée : F3P à plusieurs rangs y fait une faute mémoire GPU dans inner bond.
 - Les runs CPU tournent sur les nœuds GENOA, sans GTL (`MPICH_GPU_SUPPORT_ENABLED=0`). Ils sont les mêmes pour les deux profils : il suffit de les lancer depuis un seul des deux.
 
 ```bash
@@ -65,8 +65,8 @@ Le même cas (40x1) sur un nœud, en RCB, dans ces configurations :
 - full MPI C×1 ;
 - hybride (C/8)×8 ;
 - 1 GPU ;
-- 4 GPU ;
-- 8 GPU (Adastra uniquement).
+- 4 GPU (nœud complet sur mi300a et mi250x) ;
+- 8 GPU (profil adastra uniquement, un GPU = un GCD).
 
 C est le nombre de cœurs d'un nœud CPU : 128 sur Topaze, 192 sur Adastra.
 

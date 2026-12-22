@@ -10,11 +10,9 @@ sbatch batch/mi250x/cpu-omp-1x192.sbatch
 sbatch batch/mi250x/cpu-mpi-192x1.sbatch
 # hybrid 24x8
 sbatch batch/mi250x/cpu-hyb-24x8.sbatch
-# 1 GPU(s): 1 MPI x 8 OpenMP
+# 1 GPU(s): 2 MPI x 8 OpenMP
 sbatch batch/mi250x/1gpu.sbatch
-# 4 GPU(s): 4 MPI x 8 OpenMP
+# 4 GPU(s): 8 MPI x 8 OpenMP
 sbatch batch/mi250x/4gpu.sbatch
-# 8 GPU(s): 8 MPI x 8 OpenMP
-sbatch batch/mi250x/8gpu.sbatch
 
 cd "$OLDPWD"

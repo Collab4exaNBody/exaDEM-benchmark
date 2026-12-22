@@ -37,4 +37,4 @@ export LD_LIBRARY_PATH=${ROCM_PATH}/llvm/lib:${LD_LIBRARY_PATH}
 
 # ---------- run ----------
 srun --nodes=1 --ntasks=192 --ntasks-per-node=192 --cpus-per-task=1 --threads-per-core=1 \
-     -- ${EXADEM} f3p-node-cpu-mpi.msp --nogpu --omp_num_threads 1 --profiling-summary
+     -- ${EXADEM} f3p-node-cpu-mpi.msp --nogpu --omp_num_threads 1 --profiling-summary --plugin_db plugins-mi300a.db

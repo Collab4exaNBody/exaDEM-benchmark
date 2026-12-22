@@ -1,0 +1,12 @@
+ 
+
+-----------------------------------------------------------
+
+
+
+CINES Job Report:
+ 
+----------------- 
+
+  o  Estimated energy consumption: 485058 Joules 
+  (representing ~ 44% of the maximum nodes utilization)

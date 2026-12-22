@@ -10,6 +10,12 @@ includes:
 
 trigger_dump_broken_interface: nop
 
+evaluate_interface_breakage:
+  rebind: { result: broken_interface }
+  body:
+    - apply_interface_fracture_criterion:
+       display: false # true
+
 io_tree:
   - io_config:
      dir_name: "W20K_RCB_CPU_32"
@@ -23,6 +29,10 @@ input_data:
   - inertia_from_shape
   - set_velocity:
      value: [0, 0, 0]
+  - cost_model
+  - load_balance_rcb
+  - migrate_cell_particles:
+     ghost_dist: 0.0
   - replicate_domain:
      repeat: [ 1 , 32 , 1 ]
   # contacts fragment-fragment (apres rupture) : ~2x la raideur des liens

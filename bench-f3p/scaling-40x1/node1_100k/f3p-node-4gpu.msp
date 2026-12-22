@@ -10,6 +10,12 @@ includes:
 
 trigger_dump_broken_interface: nop
 
+evaluate_interface_breakage:
+  rebind: { result: broken_interface }
+  body:
+    - apply_interface_fracture_criterion:
+       display: false # true
+
 io_tree:
   - io_config:
      dir_name: "N100K_4GPU"
@@ -86,3 +92,4 @@ global:
   # les jonctions entre copies correspondent un peu moins bien que les faces internes
   sticking_area_tolerance: 0.05
   rcut_inc: 0.01
+  pp_tail_reserve_size: 20000000

@@ -45,14 +45,21 @@ INIT = "init_40x1"
 INIT_FILES = ["beam.conf", "block.shp", "punch.shp", "support_left.shp", "support_right.shp"]
 
 GPU_CONFIG = "proto_config_fragmentation_gpu.msp"
+# GPU only: capacity reserved (per PP interaction type and per rank) for the contacts of broken interfaces.
+# Written here because the installed GPU configs differ (mi300a: 20000000, mi250x and sources: 20000).
+# Not for CPU runs: with tens of ranks per node, this reserve per rank would not fit in memory.
+GPU_PP_TAIL = "  pp_tail_reserve_size: 20000000\n"
 CPU_CONFIG = "config_fragmentation.msp"
 
-# Machine profiles. "gpu" = one MPI rank per GPU (per GCD on MI250X).
-#   gpus_per_node       GPUs of a GPU node
-#   threads_per_gpu     OpenMP threads of a GPU rank (host cores of a GPU node / GPUs)
+# Machine profiles. "gpu" = one GPU card: one MPI rank per GPU, except on MI250X (ranks_per_gpu=2: one rank per GCD).
+#   gpus_per_node       GPUs (cards) of a GPU node
+#   ranks_per_gpu       MPI ranks of one GPU (default 1; 2 on MI250X, one per GCD)
+#   threads_per_gpu     OpenMP threads of a GPU rank (host cores of a GPU node / ranks of the node)
 #   cpu_node_cores      cores of a CPU node
 #   cpu_cores_per_gpu   CPU-equivalent of one GPU in the weak scaling
 #   node_gpus           GPU counts of the one-node comparison
+#   weak_gpu_time       optional: default time limit (s) of the weak GPU runs (else 1800)
+#   node_gpu_time       optional: default time limit (s) of the one-node GPU runs (else 7200)
 MACHINES = {
     # a100 nodes: 4 A100 + 128 cores ; milan nodes: 128 cores
     "topaze": dict(launcher="ccc_mprun", gpu_part="a100", cpu_part="milan",
@@ -68,24 +75,25 @@ MACHINES = {
     # environment of the onika/exaNBody/exaDEM install (install = path on Adastra) and GPU-aware MPI (GTL).
     # staging_buffer is not set in the .msp: exaDEM's default (false) passes the hipMalloc ghost
     # buffers directly to MPI, which needs the GTL.
-    # MI250 nodes: 4 MI250X = 8 GCDs (1 rank per GCD) + 64 cores. The GTL crashes on hipMallocManaged
-    # buffers intra-node: install_mi250x has exaDEM/exaNBody patched (m_receives received in host memory).
+    # MI250 nodes: 4 MI250X cards = 8 GCDs + 64 cores. 1 GPU = 1 card = 2 GCDs = 2 ranks (8 threads each);
+    # 1 card = 48 GENOA cores (192 / 4). The GTL crashes on hipMallocManaged buffers intra-node:
+    # install_mi250x has exaDEM/exaNBody patched (m_receives received in host memory).
     "mi250x": dict(launcher="sbatch", gpu_part="MI250", cpu_part="GENOA", launcher_opts=[],
                    install="/lus/scratch/RES1/genden15/rprat/install_mi250x",
                    gpu_env=["export MPICH_GPU_SUPPORT_ENABLED=1",
                             "export MPICH_GPU_MANAGED_MEMORY_SUPPORT_ENABLED=1"],
-                   gpus_per_node=8, threads_per_gpu=8, cpu_node_cores=192,
-                   cpu_cores_per_gpu=24, node_gpus=[1, 4, 8]),
+                   gpus_per_node=4, ranks_per_gpu=2, threads_per_gpu=8, cpu_node_cores=192,
+                   cpu_cores_per_gpu=48, node_gpus=[1, 4],   # 1 card (2 GCDs), full node (4 cards = 8 GCDs)
+                   weak_gpu_time=14400, node_gpu_time=43200),  # 30 min only reached step 1000-4000 of 20000
     # MI300 nodes: 4 MI300A APUs (1 rank per APU) + 96 cores. 1 APU = 48 GENOA cores (192 / 4).
-    # ONIKA_UNIFIED_MEMORY=1 (onika patched in install_mi300a): malloc instead of hipMallocManaged,
-    # on which the GTL crashes. Not with 1 rank (no MPI exchange): managed memory, ~10 % faster.
+    # Managed memory, as on MI250X: install_mi300a has exaDEM/exaNBody patched (m_receives received in host
+    # memory), so the GTL never sees a hipMallocManaged pointer. ONIKA_UNIFIED_MEMORY=1 (malloc) is not
+    # used: F3P with several ranks hits a GPU memory access fault in inner bond with it (2026-12-22).
     "mi300a": dict(launcher="sbatch", gpu_part="MI300", cpu_part="GENOA", launcher_opts=[],
                    install="/lus/scratch/RES1/genden15/rprat/install_mi300a",
                    gpu_env=["export MPICH_GPU_SUPPORT_ENABLED=1",
                             "export MPICH_GPU_MANAGED_MEMORY_SUPPORT_ENABLED=1",
-                            "export ONIKA_UNIFIED_MEMORY=1"],
-                   gpu_env_1rank=["export MPICH_GPU_SUPPORT_ENABLED=1",
-                                  "export ONIKA_UNIFIED_MEMORY=0   # 1 rank: no MPI, managed memory"],
+                            "export ONIKA_UNIFIED_MEMORY=0"],
                    gpus_per_node=4, threads_per_gpu=24, cpu_node_cores=192,
                    cpu_cores_per_gpu=48, node_gpus=[1, 4]),
 }
@@ -173,6 +181,12 @@ includes:
 
 trigger_dump_broken_interface: nop
 
+evaluate_interface_breakage:
+  rebind: {{ result: broken_interface }}
+  body:
+    - apply_interface_fracture_criterion:
+       display: false # true
+
 io_tree:
   - io_config:
      dir_name: "{dir_name}"
@@ -186,7 +200,7 @@ input_data:
   - inertia_from_shape
   - set_velocity:
      value: [0, 0, 0]
-  - replicate_domain:
+{pre_replicate}  - replicate_domain:
      repeat: [ 1 , {ny} , 1 ]
   # contacts fragment-fragment (apres rupture) : ~2x la raideur des liens
   - multimat_contact_params:
@@ -248,7 +262,7 @@ global:
   # les jonctions entre copies correspondent un peu moins bien que les faces internes
   sticking_area_tolerance: 0.05
   rcut_inc: 0.01
-"""
+{pp_tail}"""
 
 
 class Launcher:
@@ -267,7 +281,10 @@ class Launcher:
             env = (m["gpu_env_1rank"] if ranks == 1 and "gpu_env_1rank" in m else m["gpu_env"]) + GPU_COMMON_ENV
         else:
             env = CPU_ENV
-        args = [msp] + ([] if gpu else ["--nogpu"]) + ["--omp_num_threads", str(threads), "--profiling-summary"]
+        # one plugin database per machine: onika writes plugins.db in the working directory, and jobs of two
+        # installs (mi300a, mi250x) running in the same folder would otherwise mix their plugin paths
+        args = [msp] + ([] if gpu else ["--nogpu"]) + ["--omp_num_threads", str(threads), "--profiling-summary",
+                                                      "--plugin_db", f"plugins-{self.mname}.db"]
         text = BATCH.format(
             job=f"f3p-{self.mname}-{stem}", account=f"#SBATCH --account={a.account}\n" if a.account else "",
             part=m["gpu_part"] if gpu else m["cpu_part"], nodes=nodes, ranks=ranks,
@@ -305,9 +322,10 @@ class Launcher:
 
     def gpu(self, d, msp, ngpu, log, time_s):
         nodes = math.ceil(ngpu / self.m["gpus_per_node"])
+        ranks = ngpu * self.m.get("ranks_per_gpu", 1)
         if self.m["launcher"] == "sbatch":
-            return self._batch(d, True, nodes, ngpu, self.m["threads_per_gpu"], time_s, msp, log)
-        return self._cmd(True, nodes, ngpu, self.m["threads_per_gpu"], time_s, msp) + f" > {log} 2>&1 &"
+            return self._batch(d, True, nodes, ranks, self.m["threads_per_gpu"], time_s, msp, log)
+        return self._cmd(True, nodes, ranks, self.m["threads_per_gpu"], time_s, msp) + f" > {log} 2>&1 &"
 
     def cpu(self, d, msp, ranks, threads, log, time_s):
         nodes = math.ceil(ranks * threads / self.m["cpu_node_cores"])
@@ -331,9 +349,25 @@ def prepare_dir(name, machine):
     return d
 
 
+# Several copies: the fragments read by rank 0 are first spread over the ranks (RCB, whatever the load
+# balancing of the run), so that each rank replicates only its own part. Otherwise rank 0 alone holds the
+# ny copies until init_particles (MI250X GCD, 64 GB: out of memory from 32 GPUs on). ghost_dist 0: no
+# ghost layer yet, init_particles migrates again with the real one. migrate_cell_particles (exaNBody) moves
+# the particles only: the _interaction_opt variant would also create the per-cell interaction storage
+# for the grid before replication, smaller than the replicated grid (segfault in init_particles).
+PRE_REPLICATE = """\
+  - cost_model
+  - load_balance_rcb
+  - migrate_cell_particles:
+     ghost_dist: 0.0
+"""
+
+
 def write_msp(d, fname, *, title, config, dir_name, ny, steps, lb):
     text = TEMPLATE.format(title=title, config=config, dir_name=dir_name,
+                           pre_replicate=PRE_REPLICATE if ny > 1 else "",
                            ny=ny, npart=400000 * ny, steps=steps,
+                           pp_tail=GPU_PP_TAIL if config == GPU_CONFIG else "",
                            load_balance=LB_RCB if lb == "rcb" else LB_SLAB)
     with open(os.path.join(d, fname), "w") as f:
         f.write(text)
@@ -381,7 +415,7 @@ def weak(args, mname, m, launcher):
                       config=GPU_CONFIG, dir_name=f"W20K_{lb.upper()}_GPU_{n:02d}",
                       ny=n, steps=steps, lb=lb)
             cmds[f"{lb}_gpu"].append(launcher.gpu(d, msp, n, f"logs/{mname}/{lb}-gpu-{n:02d}.txt",
-                                                  args.weak_gpu_time))
+                                                  args.weak_gpu_time or m.get("weak_gpu_time", 1800)))
             if lb not in cpu_lbs:
                 continue
             msp = f"f3p{n}gpu-{lb}-cpu.msp"
@@ -429,8 +463,8 @@ def node1(args, mname, m, launcher):
         msp = f"f3p-node-{g}gpu.msp"
         write_msp(d, msp, title=f"One node, {steps} steps - {g} GPU(s), one MPI rank per GPU",
                   config=GPU_CONFIG, dir_name=f"N100K_{g}GPU", ny=1, steps=steps, lb="rcb")
-        cmds.append(f"# {g} GPU(s): {g} MPI x {m['threads_per_gpu']} OpenMP")
-        cmds.append(launcher.gpu(d, msp, g, f"logs/{mname}/{g}gpu.txt", args.node_gpu_time))
+        cmds.append(f"# {g} GPU(s): {g * m.get('ranks_per_gpu', 1)} MPI x {m['threads_per_gpu']} OpenMP")
+        cmds.append(launcher.gpu(d, msp, g, f"logs/{mname}/{g}gpu.txt", args.node_gpu_time or m.get("node_gpu_time", 7200)))
 
     path = write_commands(d, f"commands_{mname}_node1.sh",
                           f"[{mname}] one node, {steps} steps, 400 000 fragments, RCB", cmds)
@@ -461,9 +495,11 @@ def main():
                         "(default: $EXADEM, else 'exaDEM' from the PATH)")
     p.add_argument("-A", "--account", default="", help="project / account (-A)")
     p.add_argument("--launcher-extra", default="", help="extra options of ccc_mprun / srun")
-    p.add_argument("--weak-gpu-time", type=int, default=1800, help="time limit (s), weak GPU runs")
+    p.add_argument("--weak-gpu-time", type=int, default=0,
+                   help="time limit (s), weak GPU runs (default: weak_gpu_time of the machine, else 1800)")
     p.add_argument("--weak-cpu-time", type=int, default=7200, help="time limit (s), weak CPU runs")
-    p.add_argument("--node-gpu-time", type=int, default=7200, help="time limit (s), one-node GPU runs")
+    p.add_argument("--node-gpu-time", type=int, default=0,
+                   help="time limit (s), one-node GPU runs (default: node_gpu_time of the machine, else 7200)")
     p.add_argument("--node-cpu-time", type=int, default=14400, help="time limit (s), one-node CPU runs")
     args = p.parse_args()
 

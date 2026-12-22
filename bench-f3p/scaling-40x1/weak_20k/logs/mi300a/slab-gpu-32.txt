@@ -1,0 +1,731 @@
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+Currently Loaded Modules:
+  1) cpe/25.09           5) libfabric/2.2.0rc1    9) rocm/7.2.0
+  2) craype-x86-trento   6) craype-network-ofi   10) gmake/4.4.1
+  3) gcc-native/13.3     7) cray-libsci/25.09.0  11) cmake/4.4.3
+  4) craype/2.7.35       8) PrgEnv-gnu/8.6.0     12) cray-mpich/9.1.0
+
+ 
+
+	libmpi_gtl_hsa.so.0 => /opt/cray/pe/mpich/9.1.0/ofi/gnu/11.2/lib/libmpi_gtl_hsa.so.0 (0x000014e0daf55000)
+	libamdhip64.so.7 => /opt/rocm-7.2.0/lib/libamdhip64.so.7 (0x000014e0d7f23000)
+	libhsa-runtime64.so.1 => /opt/rocm-7.2.0/lib/libhsa-runtime64.so.1 (0x000014e0d7b2c000)
+	libmpi_gnu.so.12 => /opt/cray/pe/mpich/9.1.0/ofi/gnu/11.2/lib/libmpi_gnu.so.12 (0x000014e0d5491000)
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 24 to 24 because user speicified a positive value for configuration.omp_num_threads
+
+Version : 1.2.0
+MPI     : 32   processes
+CPU     : 192  cores (max 192) : 0-191
+OpenMP  : 24   threads (v5.0 nest=2)
+SIMD    : AVX512
+SOATL   : align=64 , vec=16
+hip    : v22.0.0 (1 GPU) , mem. align 256
+* plugin scan complete, continue ...
+*SUPPRESS* sim.simulation_state
+
+_______________  ___  _____  ________  ___________   _____   
+\_   _____/\   \/  / /  _  \ \______ \ \_   _____/  /     \  
+ |    __)_  \     / /  /_\  \ |    |  \ |    __)_  /  \ /  \ 
+ |        \ /     \/    |    \|    `   \|        \/    Y    \
+/_______  //___/\  \____|__  /_______  /_______  /\____|__  /
+        \/       \_/       \/        \/        \/         \/ 
+
+=========== hip ================
+GPUs : 32
+Type : AMD Instinct MI300A
+SMs  : 228x64 threads @ 2.1 Ghz
+Mem  : 128.00 Gb (shared=64Kb L2=4Mb)
+=================================
+
+============ Update Ghost Configuration =========
+mpi_tag             = 0
+gpu_buffer_pack     = true
+async_buffer_pack   = true
+staging_buffer      = false
+serialize_pack_send = true
+wait_all            = false
+alloc_on_device     = 0x3f11950
+=================================================
+
+
+==================== IO Directory Configuration =================
+Directory Name:             W20K_SLAB_GPU_32
+Log Filename:               W20K_SLAB_GPU_32/log.txt
+Avg Stress Tensor Filename: W20K_SLAB_GPU_32/AvgStressTensor.txt
+Interaction Basename Dir:   W20K_SLAB_GPU_32/ExaDEMAnalyses/InteractionOutputDir-
+Paraview Files Directory:   W20K_SLAB_GPU_32/ParaviewOutputs/
+Checkpoint Files Directory: W20K_SLAB_GPU_32/CheckpointFiles/
+=================================================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = support_right.shp
+=================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = support_left.shp
+=================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = punch.shp
+=================================
+
+==================== beam.conf =============
+[WARNING, read_conf_rockable] The key 'tmax' is skipped.
+[WARNING, read_conf_rockable] 'dt' is being overridden by the value defined in the rockable configuration file.
+[WARNING, read_conf_rockable] The key 'interVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'interConf' is skipped.
+[WARNING, read_conf_rockable] The key 'DVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'dVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'gravity' is skipped.
+[WARNING, read_conf_rockable] The key 'forceLaw' is skipped.
+[WARNING, read_conf_rockable] The key 'knContact' is skipped.
+[WARNING, read_conf_rockable] The key 'knContact' is skipped.
+Rockable reader  = 0 drivers - 400000 particles - 0 interactions - 11 warnings not displayed.
+Domain bounds    = (-20.12003873,-1.112248678,-0.06625866374)-(20.11706252,1.117681344,10.06781438)
+Particles        = 400000
+Domain XForm     = {(1,0,0),(0,1,0),(0,0,1)}
+Domain bounds    = (-20.53333333,-1,-2.433433332)-(20.8,1,12.56656667)
+Domain size      = 41.33333333,2,15
+Periodicity      = [false,true,false]
+Real size        = 41.33333333,2,15
+Cell size        = 0.3333333333
+Grid dimensions  = 124,6,45 (33480 cells)
+=====================================================
+======= Simulation Domain =======
+bounds    = (-20.53333333,-1,-2.433433332)-(20.8,63,12.56656667)
+dom size  = 41.33333333,64,15
+grid      = 124,192,45
+cell size = 0.3333333333
+grid size = 41.33333333,64,15
+periodic  = false , true , false
+mirror    = 
+xform     = {(1,0,0),(0,1,0),(0,0,1)} (identity)
+inv_xform = {(1,0,0),(0,1,0),(0,0,1)}
+scale     = 1 / 1
+=================================
+
+
+==================== Driver Configuraions =======================
+===== Summary
+Drivers Stats: 3 drivers (Cylinders: 0, Surfaces: 0, Balls: 0, RShapeDrivers: 3)
+===== List Of Drivers
++-------------+---------------+---------------+---------------+
+| Index       | 0             | 1             | 2             |
+| Type        | RShapeDriver  | RShapeDriver  | RShapeDriver  |
+| Motion Type | STATIONARY    | STATIONARY    | LINEAR_MOTION |
+| Center      | 18,0,-1.0001  | -18,0,-1.0001 | 0,0,11        |
+| Velocity    | 0,0,0         | 0,0,0         | 0,0,0         |
+| AngVel      | 0,0,0         | 0,0,0         | 0,0,0         |
+| Radius      | -             | -             | -             |
+| Axis        | -             | -             | -             |
+| Offset      | -             | -             | -             |
+| Normal      | -             | -             | -             |
+| Name        | support_right | support_left  | punch         |
++-------------+---------------+---------------+---------------+
+=================================================================
+Write shapes into: W20K_SLAB_GPU_32/CheckpointFiles/RestartShapeFile.shp
+========= Performance ===========
+Particles        = 12,800,000
+Cells            = 1,071,360
+MPI Processes    = 32
+OMP threads      = 24
+MPI x OMP        = 768
+Cells / MPI Proc = 33,480
+Cells / Thread   = 1,395
+Part. / MPI Proc = 400,000
+Part. / Thread   = 16,666
+=================================
+
+load_balance_slab: axis y, 192 layers on 32 ranks, estimated imbalance 0
+P00000 : (0,0,0)-(124,6,45) : shape = 124,6,45
+P00001 : (0,6,0)-(124,12,45) : shape = 124,6,45
+P00002 : (0,12,0)-(124,18,45) : shape = 124,6,45
+P00003 : (0,18,0)-(124,24,45) : shape = 124,6,45
+P00004 : (0,24,0)-(124,30,45) : shape = 124,6,45
+P00005 : (0,30,0)-(124,36,45) : shape = 124,6,45
+P00006 : (0,36,0)-(124,42,45) : shape = 124,6,45
+P00007 : (0,42,0)-(124,48,45) : shape = 124,6,45
+P00008 : (0,48,0)-(124,54,45) : shape = 124,6,45
+P00009 : (0,54,0)-(124,60,45) : shape = 124,6,45
+P00010 : (0,60,0)-(124,66,45) : shape = 124,6,45
+P00011 : (0,66,0)-(124,72,45) : shape = 124,6,45
+P00012 : (0,72,0)-(124,78,45) : shape = 124,6,45
+P00013 : (0,78,0)-(124,84,45) : shape = 124,6,45
+P00014 : (0,84,0)-(124,90,45) : shape = 124,6,45
+P00015 : (0,90,0)-(124,96,45) : shape = 124,6,45
+P00016 : (0,96,0)-(124,102,45) : shape = 124,6,45
+P00017 : (0,102,0)-(124,108,45) : shape = 124,6,45
+P00020 : (0,120,0)-(124,126,45) : shape = 124,6,45
+P00018 : (0,108,0)-(124,114,45) : shape = 124,6,45
+P00021 : (0,126,0)-(124,132,45) : shape = 124,6,45
+P00019 : (0,114,0)-(124,120,45) : shape = 124,6,45
+P00022 : (0,132,0)-(124,138,45) : shape = 124,6,45
+P00024 : (0,144,0)-(124,150,45) : shape = 124,6,45
+P00023 : (0,138,0)-(124,144,45) : shape = 124,6,45
+P00025 : (0,150,0)-(124,156,45) : shape = 124,6,45
+P00026 : (0,156,0)-(124,162,45) : shape = 124,6,45
+P00027 : (0,162,0)-(124,168,45) : shape = 124,6,45
+P00028 : (0,168,0)-(124,174,45) : shape = 124,6,45
+P00029 : (0,174,0)-(124,180,45) : shape = 124,6,45
+P00030 : (0,180,0)-(124,186,45) : shape = 124,6,45
+P00031 : (0,186,0)-(124,192,45) : shape = 124,6,45
+==================================
+Stick polyhedra ... 
+=====================================================
+* Type of interaction      = active / total / ghost
+* Number of interactions   = 424076780 / 424076780 / 0
+* Vertex - Vertex          = 0 / 0 / 0
+* Vertex - Edge            = 0 / 0 / 0
+* Vertex - Face            = 0 / 0 / 0
+* Edge   - Edge            = 0 / 0 / 0
+* Vertex - Cylinder        = 0 / 0 / 0
+* Vertex - Surface         = 0 / 0 / 0
+* Vertex - Ball            = 0 / 0 / 0
+* Vertex - Vertex (Driver) = 0 / 0 / 0
+* Vertex - Edge (Driver)   = 0 / 0 / 0
+* Vertex - Face (Driver)   = 0 / 0 / 0
+* Edge   - Edge (Driver)   = 0 / 0 / 0
+* Edge (Driver) - Vertex   = 0 / 0 / 0
+* Face (Driver) - Vertex   = 0 / 0 / 0
+* Vertice - Vertex (Stick) = 424076780 / 424076780 / 0
+=====================================================
+=====================================================
+* Type of interaction      = active / total / ghost
+* Number of interactions   = 424076780 / 617511874 / 30384824
+* Vertex - Vertex          = 0 / 52138469 / 4310632
+* Vertex - Edge            = 0 / 113165173 / 9326576
+* Vertex - Face            = 0 / 14125310 / 1255552
+* Edge   - Edge            = 0 / 13985278 / 1105568
+* Vertex - Cylinder        = 0 / 0 / 0
+* Vertex - Surface         = 0 / 0 / 0
+* Vertex - Ball            = 0 / 0 / 0
+* Vertex - Vertex (Driver) = 0 / 0 / 0
+* Vertex - Edge (Driver)   = 0 / 17856 / 0
+* Vertex - Face (Driver)   = 0 / 0 / 0
+* Edge   - Edge (Driver)   = 0 / 3008 / 0
+* Edge (Driver) - Vertex   = 0 / 0 / 0
+* Face (Driver) - Vertex   = 0 / 0 / 0
+* Vertice - Vertex (Stick) = 424076780 / 424076780 / 14386496
+=====================================================
+[check_dt_critical] The time step is correctly defined, dt_critical: 0.000060
+     Step     Time          Particles  Mv/Ext/Imb.       |dn|  avg. act. I     avg. I   avg. Ec   avg. Erot     Volume       Mass  Throughput    Interfaces
+        0  0.000000e+00      12800000               0.000e+00       33.131     63.354  0.000e+00  0.000e+00  3.968e+04  6.499e+01  0.0000e+00      82311774
+Write paraview W20K_SLAB_GPU_32/ParaviewOutputFiles/exadem_0000000000
+Write paraview W20K_SLAB_GPU_32/ParaviewOutputFiles/interface_0000000000
+        1  1.000000e-06      12800000               0.000e+00       33.131     63.354  4.892e-32  1.099e-29  3.968e+04  6.499e+01  0.0000e+00      82311774
+      500  5.000000e-04      12800000               4.676e-05       33.662     63.360  4.174e-10  1.081e-10  3.968e+04  6.499e+01  1.4615e+09      82310270
+     1000  1.000000e-03      12800000               7.782e-05       34.662     63.392  1.476e-09  6.207e-10  3.968e+04  6.499e+01  9.7815e+08      82303677
+     1500  1.500000e-03      12800000               1.054e-04       35.214     63.433  3.605e-09  1.241e-09  3.968e+04  6.499e+01  1.1818e+09      82294655
+     2000  2.000000e-03      12800000               1.336e-04       35.700     63.482  8.164e-09  3.731e-10  3.968e+04  6.499e+01  1.2976e+09      82283802
+     2500  2.500000e-03      12800000               1.552e-04       35.577     63.541  1.642e-08  6.240e-10  3.968e+04  6.499e+01  1.2718e+09      82270804
+     3000  3.000000e-03      12800000               1.722e-04       35.542     63.605  2.840e-08  5.997e-10  3.968e+04  6.499e+01  1.2597e+09      82257355
+     3500  3.500000e-03      12800000               1.787e-04       35.555     63.668  4.408e-08  7.229e-10  3.968e+04  6.499e+01  1.2614e+09      82244217
+     4000  4.000000e-03      12800000               1.795e-04       35.547     63.726  6.330e-08  9.952e-10  3.968e+04  6.499e+01  1.2580e+09      82232231
+     4500  4.500000e-03      12800000               1.778e-04       35.509     63.772  8.594e-08  1.126e-09  3.968e+04  6.499e+01  1.2703e+09      82222640
+     5000  5.000000e-03      12800000               1.727e-04       35.479     63.817  1.112e-07  1.523e-09  3.968e+04  6.499e+01  1.2684e+09      82213168
+     5500  5.500000e-03      12800000               1.640e-04       35.487     63.865  1.370e-07  1.890e-09  3.968e+04  6.499e+01  1.2677e+09      82202610
+     6000  6.000000e-03      12800000               1.527e-04       35.538     63.922  1.606e-07  2.140e-09  3.968e+04  6.499e+01  1.2661e+09      82189641
+     6500  6.500000e-03      12800000               1.394e-04       35.645     63.990  1.794e-07  2.184e-09  3.968e+04  6.499e+01  1.2635e+09      82174581
+     7000  7.000000e-03      12800000               1.237e-04       35.649     64.082  1.922e-07  1.979e-09  3.968e+04  6.499e+01  1.1391e+09      82154474
+     7500  7.500000e-03      12800000               1.061e-04       35.641     64.190  1.990e-07  1.620e-09  3.968e+04  6.499e+01  9.7992e+08      82130570
+     8000  8.000000e-03      12800000               8.664e-05       35.645     64.308  2.003e-07  1.237e-09  3.968e+04  6.499e+01  1.2630e+09      82103838
+     8500  8.500000e-03      12800000               6.692e-05       35.655     64.418  1.976e-07  8.861e-10  3.968e+04  6.499e+01  1.2623e+09      82078485
+     9000  9.000000e-03      12800000               4.771e-05       35.653     64.515  1.924e-07  5.851e-10  3.968e+04  6.499e+01  1.2659e+09      82055300
+     9500  9.500000e-03      12800000               3.052e-05       35.638     64.592  1.866e-07  3.611e-10  3.968e+04  6.499e+01  1.2569e+09      82036822
+    10000  1.000000e-02      12800000               3.395e-05       35.672     64.650  1.790e-07  4.593e-10  3.968e+04  6.499e+01  1.2581e+09      82022957
+    10500  1.050000e-02      12800000               7.235e-05       35.798     64.708  1.657e-07  5.575e-10  3.968e+04  6.499e+01  1.2623e+09      82009720
+    11000  1.100000e-02      12800000               1.027e-04       35.956     64.804  1.447e-07  5.415e-10  3.968e+04  6.499e+01  1.2553e+09      81989061
+    11500  1.150000e-02      12800000               1.402e-04       36.020     64.961  1.168e-07  9.223e-10  3.968e+04  6.499e+01  8.5412e+08      81954576
+    12000  1.200000e-02      12800000               1.793e-04       36.103     65.170  8.662e-08  1.246e-09  3.968e+04  6.499e+01  1.2331e+09      81907670
+    12500  1.250000e-02      12800000               2.002e-04       36.224     65.369  6.020e-08  1.150e-09  3.968e+04  6.499e+01  1.2330e+09      81862585
+    13000  1.300000e-02      12800000               2.055e-04       36.364     65.502  4.330e-08  1.188e-09  3.968e+04  6.499e+01  1.2392e+09      81832063
+    13500  1.350000e-02      12800000               2.022e-04       36.461     65.567  3.844e-08  1.194e-09  3.968e+04  6.499e+01  1.2399e+09      81817310
+    14000  1.400000e-02      12800000               1.883e-04       36.519     65.614  4.376e-08  1.391e-09  3.968e+04  6.499e+01  1.2376e+09      81806707
+    14500  1.450000e-02      12800000               1.674e-04       36.553     65.699  5.247e-08  1.738e-09  3.968e+04  6.499e+01  1.2264e+09      81786368
+    15000  1.500000e-02      12800000               1.399e-04       36.593     65.890  5.607e-08  1.932e-09  3.968e+04  6.499e+01  1.2022e+09      81740255
+    15500  1.550000e-02      12800000               1.118e-04       36.640     66.150  5.007e-08  1.948e-09  3.968e+04  6.499e+01  1.2149e+09      81677699
+    16000  1.600000e-02      12800000               1.229e-04       36.664     66.432  3.726e-08  1.897e-09  3.968e+04  6.499e+01  1.2048e+09      81609836
+    16500  1.650000e-02      12800000               1.451e-04       36.638     66.711  2.494e-08  2.019e-09  3.968e+04  6.499e+01  1.1905e+09      81542627
+    17000  1.700000e-02      12800000               1.789e-04       36.578     66.988  1.952e-08  4.391e-09  3.968e+04  6.499e+01  1.1800e+09      81477585
+    17500  1.750000e-02      12800000               2.123e-04       36.524     67.381  3.976e-08  1.358e-08  3.968e+04  6.499e+01  1.0630e+09      81390590
+    18000  1.800000e-02      12800000               2.534e-04       36.531     67.837  8.545e-08  1.515e-08  3.968e+04  6.499e+01  1.1625e+09      81289294
+    18500  1.850000e-02      12800000  m            2.767e-04       36.319     67.930  1.459e-07  1.731e-08  3.968e+04  6.499e+01  3.4001e+08      81189751
+    19000  1.900000e-02      12800000               2.615e-04       36.749     68.250  2.200e-07  1.535e-08  3.968e+04  6.499e+01  1.2296e+09      81119258
+    19500  1.950000e-02      12800000               2.178e-04       37.494     68.450  2.895e-07  1.231e-08  3.968e+04  6.499e+01  1.2223e+09      81075405
+    20000  2.000000e-02      12800000               1.674e-04       37.876     68.581  3.405e-07  9.028e-09  3.968e+04  6.499e+01  1.2076e+09      81047181
+
+Profiling .........................................  tot. time  ( GPU )   avginb  maxinb     count  percent
+sim ...............................................  3.798e+05            0.001   0.001         1  100.00%
+  message
+  hw_device_init ..................................  1.303e+02            3.018   3.018         1   0.03%
+    mpi_comm_world
+    init_cuda .....................................  1.302e+02            3.018   3.018         1   0.03%
+  global
+  update_ghost_config
+  io_config
+  drivers .........................................  2.650e+02            0.113   0.113         1   0.07%
+    init_drivers
+    setup_drivers
+      register_rshape
+      register_rshape
+      register_rshape
+    backup_drivers
+    driver_vertices ...............................  2.407e+02            0.128   0.128         1   0.06%
+  domain
+  grid_flavor_dem_fragmentation
+  particle_regions
+  input_data ......................................  2.058e+04            0.993   0.993         1   5.42%
+    read_conf_rockable ............................  1.520e+04            0.090   0.090         1   4.00%
+    density_from_shape ............................  3.224e+03            0.024   0.024         1   0.85%
+    inertia_from_shape
+    set_velocity ..................................  6.271e+01 (9.73e+00) 2.740   2.740         1   0.02%
+    replicate_domain ..............................  2.081e+03            9.151   9.151         1   0.55%
+    multimat_contact_params
+    drivers_contact_params
+    inner_bond_params
+  check_input_data ................................  2.050e+04            0.032   0.032         1   5.40%
+    update_traversals
+    check_homothety ...............................  2.046e+04            0.032   0.032         1   5.39%
+    check_group_completeness
+  init_rcut_max
+    dem_rcut_max
+    nbh_dist
+    check_rcut
+  grid_memory_compact
+  print_domain
+  print_drivers
+  driver_extractor_summary
+  write_shape_file
+  performance_adviser .............................  3.089e+02            0.033   0.033         1   0.08%
+  first_iteration .................................  1.117e+05            0.000   0.000         1  29.40%
+    init_particles ................................  2.935e+04            0.078   0.078         1   7.73%
+      move_particles
+      extend_domain
+      load_balance
+        dem_cost_model
+        load_balance_slab
+      migrate_particles ...........................  1.774e+03            8.200   8.200         1   0.47%
+        migrate_cell_particles_interaction_opt ....  1.766e+03            8.234   8.234         1   0.46%
+        rebuild_amr
+        backup_dem
+      ghost_full_update ...........................  1.668e+04            0.050   0.050         1   4.39%
+        dem_ghost_comm_scheme .....................  1.473e+04            0.038   0.038         1   3.88%
+        ghost_update_all ..........................  5.185e+02 (5.20e+02) 0.058   0.058         1   0.14%
+        update_traversals
+        compute_all_vertices ......................  1.413e+03            0.193   0.193         1   0.37%
+          compute_new_vertices ....................  1.413e+03            0.193   0.193         1   0.37%
+            update_persistent_interactions
+            prefetch_all_fields_gpu ...............  9.300e+02            0.305   0.305         1   0.24%
+            compute_vertices ......................  4.823e+02 (3.91e+02) 0.033   0.033         1   0.13%
+          driver_vertices
+      grid_memory_compact
+      grid_rshape_driver ..........................  4.824e+01            0.257   0.257         1   0.01%
+      init_update_particle_neighbors ..............  1.078e+04            0.207   0.207         1   2.84%
+        amr_grid_pairs
+        check_polyhedra_cell_size .................  2.906e+02 (1.46e+00) 0.437   0.437         1   0.08%
+        chunk_neighbors_contact ...................  7.140e+02            0.067   0.067         1   0.19%
+        prepro_fragmentation ......................  1.496e+03            0.161   0.161         1   0.39%
+          stick_polyhedra .........................  1.442e+03            0.154   0.154         1   0.38%
+          stats_interactions ......................  5.422e+01           10.157  10.157         1   0.01%
+        chunk_neighbors_impl ......................  8.229e+03            0.268   0.268         1   2.17%
+          nbh_polyhedron_gpu ......................  3.302e+03 (6.25e+02) 0.057   0.057         1   0.87%
+          update_interaction_ghost ................  2.221e+03            1.347   1.347         1   0.58%
+          classify_interaction_ghost ..............  4.675e+02            0.160   0.160         1   0.12%
+          update_interfaces .......................  5.599e+02            7.293   7.293         1   0.15%
+          prefetch_all_fields_gpu .................  1.535e+02            0.226   0.226         1   0.04%
+          prefetch_classifier_gpu .................  1.496e+03            0.120   0.120         1   0.39%
+        update_persistent_interactions
+        stats_classifier
+    reset_force_moment (G)
+    compute_force .................................  3.864e+04            0.028   0.028         1  10.17%
+      contact_multimat_polyhedron .................  3.829e+04 (1.79e+02) 0.028   0.028         1  10.08%
+      inner_bond_polyhedron .......................  3.444e+02 (3.44e+02) 0.021   0.021         1   0.09%
+    dt_critical ...................................  1.817e+02            0.785   0.785         1   0.05%
+      min_mass ....................................  1.790e+02 (1.70e+00) 0.799   0.799         1   0.05%
+      check_dt_critical
+    simulation_state (G)
+    print_simulation_state
+    dump_data_paraview ............................  4.344e+04            0.000   0.000         1  11.44%
+      timestep_paraview_file
+      message
+      message
+      particle_write_paraview_generic .............  4.246e+04            0.023   0.023         1  11.18%
+        write_paraview_polyhedra_pvtu .............  1.851e+04            0.009   0.009         1   4.87%
+        write_paraview_obb_particles ..............  2.697e+03            0.148   0.148         1   0.71%
+        timestep_paraview_file
+        message
+        message
+        write_paraview_interfaces .................  2.125e+04            0.044   0.044         1   5.60%
+      paraview_driver .............................  9.822e+02            0.932   0.932         1   0.26%
+      contact_network_paraview
+        timestep_paraview_file
+        dump_contact_network
+    next_time_step
+  loop ............................................  2.260e+05            0.000   0.000         1  59.50% / 100.00%
+    start_iteration ...............................  7.930e+01            1.228  26.594     20000   0.02% /  0.04%
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      trigger_thermo_state
+        boolean_or
+        boolean_or
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      boolean_or
+    scheme ........................................  2.236e+05            0.021   2.837     20000  58.87% / 98.95%
+      combined_compute_prolog .....................  3.164e+03 (2.84e+03) 0.303   4.277     20000   0.83% /  1.40%
+      push_f_v_r_driver
+      push_f_v_driver
+      push_av_to_quat_driver
+      check_and_update_particles ..................  1.061e+05            0.063   3.826     20000  27.94% / 46.95%
+        trigger_move_particles ....................  6.899e+04            0.100   4.117     20000  18.16% / 30.53%
+          evaluate_particle_displ .................  5.951e+04            0.187  28.056     20000  15.67% / 26.34%
+            vertex_displ_over .....................  1.895e+04 (4.88e+03) 0.434   4.769     20000   4.99% /  8.38%
+            apply_interface_fracture_criterion ....  2.757e+04 (2.23e+04) 0.009   0.372     20000   7.26% / 12.20%
+            update_broken_interfaces_gpu ..........  1.297e+04 (6.80e+03) 0.699  30.765     20000   3.41% /  5.74%
+            boolean_or
+          driver_displ_over .......................  9.452e+03            1.350   6.132     20000   2.49% /  4.18%
+          boolean_or
+        boolean_or
+        update_particles_full .....................  1.303e+04            0.016   0.016         1   3.43% /  5.77%
+          backup_drivers
+          particle_generator
+            message
+            check_homothety
+          update_particles_full_body ..............  1.303e+04            0.016   0.016         1   3.43% /  5.77%
+            unclassify_gpu ........................  2.217e+03 (1.55e+02) 0.044   0.044         1   0.58% /  0.98%
+            move_particles_interaction_opt ........  1.760e+03            0.987   0.987         1   0.46% /  0.78%
+            trigger_load_balance ..................  1.835e+03            0.156   0.156         1   0.48% /  0.81%
+              trigger_lb_tmp
+                nth_timestep
+              extend_domain .......................  1.834e+03            0.156   0.156         1   0.48% /  0.81%
+              boolean_or
+            load_balancing_if_triggered
+              load_balance
+                dem_cost_model
+                load_balance_slab
+              grid_rshape_driver
+            parallel_update_particles .............  7.219e+03            0.029   0.029         1   1.90% /  3.19%
+              migrate_particles
+                migrate_cell_particles_interaction_opt
+                rebuild_amr
+                backup_dem
+              ghost_full_update ...................  2.984e+03            0.036   0.036         1   0.79% /  1.32%
+                dem_ghost_comm_scheme .............  2.106e+03            0.000   0.000         1   0.55% /  0.93%
+                ghost_update_all ..................  5.603e+02 (1.75e+02) 0.134   0.134         1   0.15% /  0.25%
+                update_traversals
+                compute_all_vertices ..............  3.171e+02            0.198   0.198         1   0.08% /  0.14%
+                  compute_new_vertices ............  3.170e+02            0.198   0.198         1   0.08% /  0.14%
+                    update_persistent_interactions   9.863e+01            0.035   0.035         1   0.03% /  0.04%
+                    prefetch_all_fields_gpu .......  1.652e+02            0.150   0.150         1   0.04% /  0.07%
+                    compute_vertices ..............  5.315e+01 (5.24e+01) 1.101   1.101         1   0.01% /  0.02%
+                  driver_vertices
+              grid_memory_compact
+              grid_rshape_driver ..................  4.732e+01            0.285   0.285         1   0.01% /  0.02%
+              update_particle_neighbors ...........  4.155e+03            0.049   0.049         1   1.09% /  1.84%
+                amr_grid_pairs
+                check_polyhedra_cell_size .........  1.152e+02 (4.64e-01) 1.232   1.232         1   0.03% /  0.05%
+                chunk_neighbors_impl ..............  4.040e+03            0.051   0.051         1   1.06% /  1.79%
+                  nbh_polyhedron_gpu ..............  1.990e+03 (3.03e+02) 0.055   0.055         1   0.52% /  0.88%
+                  update_interaction_ghost ........  3.131e+02            0.959   0.959         1   0.08% /  0.14%
+                  classify_interaction_ghost
+                  update_interfaces ...............  7.011e+01            3.809   3.809         1   0.02% /  0.03%
+                  prefetch_all_fields_gpu .........  1.641e+02            0.188   0.188         1   0.04% /  0.07%
+                  prefetch_classifier_gpu .........  1.487e+03            0.110   0.110         1   0.39% /  0.66%
+        update_particles_fast .....................  2.403e+04            0.139   0.890     19999   6.33% / 10.63%
+          update_particles_fast_body ..............  2.401e+04            0.139   0.891     19999   6.32% / 10.63%
+            ghost_update_rq .......................  1.527e+04 (1.29e+04) 0.211   1.278     19999   4.02% /  6.76%
+            compute_vertices ......................  8.377e+03 (8.07e+03) 0.079   2.182     19999   2.21% /  3.71%
+            driver_vertices .......................  3.493e+02 (1.29e+02) 0.634  19.589     19999   0.09% /  0.15%
+        lb_event_counter
+      reset_force_driver ..........................  3.257e+02 (1.10e+02) 0.650  11.287     20000   0.09% /  0.14%
+      reset_force_moment ..........................  1.262e+03 (1.04e+03) 0.228   7.122     20000   0.33% /  0.56%
+      compute_force ...............................  1.086e+05            0.069   2.713     20000  28.59% / 48.06%
+        contact_multimat_polyhedron ...............  4.581e+04 (4.41e+04) 0.096   5.720     20000  12.06% / 20.27%
+        inner_bond_polyhedron .....................  6.276e+04 (6.24e+04) 0.061   0.435     20000  16.52% / 27.77%
+      update_stress_tensor
+        compute_stress_tensor
+          reset_stress
+          stress_tensor
+          set_div_stress_v
+      force_to_accel ..............................  1.437e+03 (1.17e+03) 0.537  10.658     20000   0.38% /  0.64%
+      force_to_accel_driver
+      push_f_v_driver
+      combined_compute_epilog .....................  2.586e+03 (2.31e+03) 0.363   7.345     20000   0.68% /  1.14%
+    end_iteration .................................  7.347e+02            0.765  23.980     20000   0.19% /  0.33%
+      thermo_state_if_triggered ...................  6.740e+02            0.018   0.077        41   0.18% /  0.30%
+        simulation_state ..........................  6.739e+02 (5.57e+02) 0.018   0.077        41   0.18% /  0.30%
+      analyses_if_triggered
+      driver_extractor_if_triggered
+        driver_extractor_require_force_moment
+        trigger_driver_force_moment
+          compute_driver_force_moment
+        driver_extractor
+      dump_data_if_triggered
+        cleanup_before_dump
+          extend_domain
+          load_balance
+            dem_cost_model
+            load_balance_slab
+          update_particles_full_body
+            unclassify_gpu
+            move_particles_interaction_opt
+            trigger_load_balance
+              trigger_lb_tmp
+                nth_timestep
+              extend_domain
+              boolean_or
+            load_balancing_if_triggered
+              load_balance
+                dem_cost_model
+                load_balance_slab
+              grid_rshape_driver
+            parallel_update_particles
+              migrate_particles
+                migrate_cell_particles_interaction_opt
+                rebuild_amr
+                backup_dem
+              ghost_full_update
+                dem_ghost_comm_scheme
+                ghost_update_all
+                update_traversals
+                compute_all_vertices
+                  compute_new_vertices
+                    update_persistent_interactions
+                    prefetch_all_fields_gpu
+                    compute_vertices
+                  driver_vertices
+              grid_memory_compact
+              grid_rshape_driver
+              update_particle_neighbors
+                amr_grid_pairs
+                check_polyhedra_cell_size
+                chunk_neighbors_impl
+                  nbh_polyhedron_gpu
+                  update_interaction_ghost
+                  classify_interaction_ghost
+                  update_interfaces
+                  prefetch_all_fields_gpu
+                  prefetch_classifier_gpu
+        dump_data_particles
+          timestep_paraview_file
+          message
+          message
+          unclassify_gpu
+          stats_interactions
+          write_dump_particle_fragmentation
+          write_op_drivers
+          dump_drivers
+          chunk_neighbors_impl
+            nbh_polyhedron_gpu
+            update_interaction_ghost
+            classify_interaction_ghost
+            update_interfaces
+            prefetch_all_fields_gpu
+            prefetch_classifier_gpu
+      dump_paraview_if_triggered
+        dump_data_paraview
+          timestep_paraview_file
+          message
+          message
+          particle_write_paraview_generic
+            write_paraview_polyhedra_pvtu
+            write_paraview_obb_particles
+            timestep_paraview_file
+            message
+            message
+            write_paraview_interfaces
+          paraview_driver
+          contact_network_paraview
+            timestep_paraview_file
+            dump_contact_network
+      print_log_if_triggered
+        print_simulation_state
+      dump_thermo_if_triggered
+      dump_stress_tensor_if_triggered
+        domain_volume
+        avg_stress_tensor
+        write_stress_tensor
+    next_time_step
+    sim_continue
+  finalize_cuda ...................................  3.311e+02            0.238   0.238         1   0.09%
+==================================
+
+ 
+
+-----------------------------------------------------------
+
+
+
+CINES Job Report:
+ 
+----------------- 
+
+  o  Estimated energy consumption: 7485396 Joules 
+  (representing ~ 68% of the maximum nodes utilization)
