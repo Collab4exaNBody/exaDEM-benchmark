@@ -1,0 +1,8 @@
+*.sqlite
+*.nsys-rep
+*W20K_*
+*N100K_*
+*.db
+*ExaDEMOutputDir*
+*.tgz
+*.csv
