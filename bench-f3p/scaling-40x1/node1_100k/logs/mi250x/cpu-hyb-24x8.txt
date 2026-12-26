@@ -1,0 +1,801 @@
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+Currently Loaded Modules:
+  1) cpe/25.09           5) libfabric/2.2.0rc1    9) rocm/7.2.0
+  2) craype-x86-trento   6) craype-network-ofi   10) gmake/4.4.1
+  3) gcc-native/13.3     7) cray-libsci/25.09.0  11) cmake/4.4.3
+  4) craype/2.7.35       8) PrgEnv-gnu/8.6.0     12) cray-mpich/9.1.0
+
+ 
+
+	libmpi_gtl_hsa.so.0 => /opt/cray/pe/mpich/9.1.0/gtl/lib/libmpi_gtl_hsa.so.0 (0x000014c6c8b03000)
+	libamdhip64.so.7 => /lus/home/softs/rocm/7.2.0/lib/libamdhip64.so.7 (0x000014c6c5aec000)
+	libhsa-runtime64.so.1 => /lus/home/softs/rocm/7.2.0/lib/libhsa-runtime64.so.1 (0x000014c6c56f5000)
+	libmpi_gnu.so.12 => /opt/cray/pe/mpich/9.1.0/ofi/gnu/11.2/lib/libmpi_gnu.so.12 (0x000014c6c3058000)
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+
+The following have been reloaded with a version change:
+  1) cray-mpich/9.0.1 => cray-mpich/9.1.0
+
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+*WARNING* Overriding OpenMP's OMP_NUM_THREADS variable from 8 to 8 because user speicified a positive value for configuration.omp_num_threads
+
+Version : 1.2.0
+MPI     : 24   processes
+CPU     : 384  cores (max 384) : 0-383
+OpenMP  : 8    threads (v5.0 nest=2)
+SIMD    : AVX2
+SOATL   : align=32 , vec=8
+hip    : v22.0.0 (no GPU) , mem. align 256
+*SUPPRESS* sim.simulation_state
+
+_______________  ___  _____  ________  ___________   _____   
+\_   _____/\   \/  / /  _  \ \______ \ \_   _____/  /     \  
+ |    __)_  \     / /  /_\  \ |    |  \ |    __)_  /  \ /  \ 
+ |        \ /     \/    |    \|    `   \|        \/    Y    \
+/_______  //___/\  \____|__  /_______  /_______  /\____|__  /
+        \/       \_/       \/        \/        \/         \/ 
+
+=========== hip ================
+No GPU found
+=================================
+
+============ Update Ghost Configuration =========
+mpi_tag             = 0
+gpu_buffer_pack     = false
+async_buffer_pack   = true
+staging_buffer      = false
+serialize_pack_send = true
+wait_all            = false
+alloc_on_device     = 0
+=================================================
+
+
+==================== IO Directory Configuration =================
+Directory Name:             N100K_CPU_HYB
+Log Filename:               N100K_CPU_HYB/log.txt
+Avg Stress Tensor Filename: N100K_CPU_HYB/AvgStressTensor.txt
+Interaction Basename Dir:   N100K_CPU_HYB/ExaDEMAnalyses/InteractionOutputDir-
+Paraview Files Directory:   N100K_CPU_HYB/ParaviewOutputs/
+Checkpoint Files Directory: N100K_CPU_HYB/CheckpointFiles/
+=================================================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = support_right.shp
+=================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = support_left.shp
+=================================
+[WARNING, register_stl_mesh/rshape] Shape I/m is ignored because the mass is not defined
+========= STL Mesh ==============
+Name     = punch.shp
+=================================
+
+==================== beam.conf =============
+[WARNING, read_conf_rockable] The key 'tmax' is skipped.
+[WARNING, read_conf_rockable] 'dt' is being overridden by the value defined in the rockable configuration file.
+[WARNING, read_conf_rockable] The key 'interVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'interConf' is skipped.
+[WARNING, read_conf_rockable] The key 'DVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'dVerlet' is skipped.
+[WARNING, read_conf_rockable] The key 'gravity' is skipped.
+[WARNING, read_conf_rockable] The key 'forceLaw' is skipped.
+[WARNING, read_conf_rockable] The key 'knContact' is skipped.
+[WARNING, read_conf_rockable] The key 'knContact' is skipped.
+Rockable reader  = 0 drivers - 400000 particles - 0 interactions - 11 warnings not displayed.
+Domain bounds    = (-2.0120038725e+01,-1.1122486777e+00,-6.6258663737e-02)-(2.0117062523e+01,1.1176813442e+00,1.0067814377e+01)
+Particles        = 400000
+Domain XForm     = {(1.0000000000e+00,0.0000000000e+00,0.0000000000e+00),(0.0000000000e+00,1.0000000000e+00,0.0000000000e+00),(0.0000000000e+00,0.0000000000e+00,1.0000000000e+00)}
+Domain bounds    = (-2.0533333333e+01,-1.0000000000e+00,-2.4334333323e+00)-(2.0800000000e+01,1.0000000000e+00,1.2566566668e+01)
+Domain size      = 4.1333333333e+01,2.0000000000e+00,1.5000000000e+01
+Periodicity      = [false,true,false]
+Real size        = 4.1333333333e+01,2.0000000000e+00,1.5000000000e+01
+Cell size        = 3.3333333333e-01
+Grid dimensions  = 124,6,45 (33480 cells)
+=====================================================
+======= Simulation Domain =======
+bounds    = (-20.53333333,-1,-2.433433332)-(20.8,1,12.56656667)
+dom size  = 41.33333333,2,15
+grid      = 124,6,45
+cell size = 0.3333333333
+grid size = 41.33333333,2,15
+periodic  = false , true , false
+mirror    = 
+xform     = {(1,0,0),(0,1,0),(0,0,1)} (identity)
+inv_xform = {(1,0,0),(0,1,0),(0,0,1)}
+scale     = 1 / 1
+=================================
+
+
+==================== Driver Configuraions =======================
+===== Summary
+Drivers Stats: 3 drivers (Cylinders: 0, Surfaces: 0, Balls: 0, RShapeDrivers: 3)
+===== List Of Drivers
++-------------+---------------+---------------+---------------+
+| Index       | 0             | 1             | 2             |
+| Type        | RShapeDriver  | RShapeDriver  | RShapeDriver  |
+| Motion Type | STATIONARY    | STATIONARY    | LINEAR_MOTION |
+| Center      | 18,0,-1.0001  | -18,0,-1.0001 | 0,0,11        |
+| Velocity    | 0,0,0         | 0,0,0         | 0,0,0         |
+| AngVel      | 0,0,0         | 0,0,0         | 0,0,0         |
+| Radius      | -             | -             | -             |
+| Axis        | -             | -             | -             |
+| Offset      | -             | -             | -             |
+| Normal      | -             | -             | -             |
+| Name        | support_right | support_left  | punch         |
++-------------+---------------+---------------+---------------+
+=================================================================
+Write shapes into: N100K_CPU_HYB/CheckpointFiles/RestartShapeFile.shp
+========= Performance ===========
+Particles        = 400,000
+Cells            = 33,480
+MPI Processes    = 24
+OMP threads      = 8
+MPI x OMP        = 192
+Cells / MPI Proc = 1,395
+Cells / Thread   = 174
+Part. / MPI Proc = 16,666
+Part. / Thread   = 2,083
+=================================
+
+==================================
+Stick polyhedra ... 
+=====================================================
+* Type of interaction      = active / total / ghost
+* Number of interactions   = 13253124 / 19293576 / 1507266
+* Vertex - Vertex          = 0 / 1628281 / 188387
+* Vertex - Edge            = 0 / 3533716 / 401748
+* Vertex - Face            = 0 / 441306 / 53460
+* Edge   - Edge            = 0 / 436497 / 47586
+* Vertex - Cylinder        = 0 / 0 / 0
+* Vertex - Surface         = 0 / 0 / 0
+* Vertex - Ball            = 0 / 0 / 0
+* Vertex - Vertex (Driver) = 0 / 0 / 0
+* Vertex - Edge (Driver)   = 0 / 558 / 0
+* Vertex - Face (Driver)   = 0 / 0 / 0
+* Edge   - Edge (Driver)   = 0 / 94 / 0
+* Edge (Driver) - Vertex   = 0 / 0 / 0
+* Face (Driver) - Vertex   = 0 / 0 / 0
+* Vertice - Vertex (Stick) = 13253124 / 13253124 / 816085
+=====================================================
+[check_dt_critical] The time step is correctly defined, dt_critical: 0.000060
+     Step     Time          Particles  Mv/Ext/Imb.       |dn|  avg. act. I     avg. I   avg. Ec   avg. Erot     Volume       Mass  Throughput    Interfaces
+        0  0.000000e+00        400000               0.000e+00       33.133     63.333  0.000e+00  0.000e+00  1.240e+03  2.031e+00  0.0000e+00       2572367
+Write paraview N100K_CPU_HYB/ParaviewOutputFiles/exadem_0000000000
+Write paraview N100K_CPU_HYB/ParaviewOutputFiles/interface_0000000000
+        1  1.000000e-06        400000               0.000e+00       33.133     63.333  1.028e-32  3.013e-30  1.240e+03  2.031e+00  0.0000e+00       2572367
+      500  5.000000e-04        400000               4.676e-05       33.663     63.340  4.174e-10  1.081e-10  1.240e+03  2.031e+00  1.9390e+07       2572320
+     1000  1.000000e-03        400000               7.782e-05       34.702     63.382  1.489e-09  3.830e-09  1.240e+03  2.031e+00  1.8823e+07       2572050
+     1500  1.500000e-03        400000               1.054e-04       35.208     63.419  3.604e-09  1.323e-09  1.240e+03  2.031e+00  1.8660e+07       2571796
+     2000  2.000000e-03        400000               1.336e-04       35.699     63.466  8.164e-09  3.347e-10  1.240e+03  2.031e+00  1.7124e+07       2571470
+     2500  2.500000e-03        400000               1.548e-04       35.580     63.523  1.641e-08  8.220e-10  1.240e+03  2.031e+00  1.8577e+07       2571072
+     3000  3.000000e-03        400000               1.700e-04       35.544     63.591  2.843e-08  6.930e-10  1.240e+03  2.031e+00  1.8576e+07       2570628
+     3500  3.500000e-03        400000               1.760e-04       35.556     63.651  4.417e-08  9.353e-10  1.240e+03  2.031e+00  1.8542e+07       2570232
+     4000  4.000000e-03        400000               1.778e-04       35.549     63.712  6.352e-08  8.727e-10  1.240e+03  2.031e+00  1.7452e+07       2569845
+     4500  4.500000e-03        400000               1.759e-04       35.512     63.757  8.629e-08  1.114e-09  1.240e+03  2.031e+00  1.8709e+07       2569548
+     5000  5.000000e-03        400000               1.708e-04       35.481     63.802  1.117e-07  1.511e-09  1.240e+03  2.031e+00  1.7546e+07       2569248
+     5500  5.500000e-03        400000               1.620e-04       35.487     63.851  1.376e-07  1.822e-09  1.240e+03  2.031e+00  1.6967e+07       2568911
+     6000  6.000000e-03        400000               1.505e-04       35.537     63.908  1.613e-07  2.213e-09  1.240e+03  2.031e+00  1.7021e+07       2568508
+     6500  6.500000e-03        400000               1.370e-04       35.645     63.977  1.801e-07  2.232e-09  1.240e+03  2.031e+00  1.8020e+07       2568034
+     7000  7.000000e-03        400000               1.214e-04       35.649     64.067  1.929e-07  2.006e-09  1.240e+03  2.031e+00  1.8535e+07       2567411
+     7500  7.500000e-03        400000               1.036e-04       35.641     64.177  1.996e-07  1.602e-09  1.240e+03  2.031e+00  1.8474e+07       2566649
+     8000  8.000000e-03        400000               8.386e-05       35.646     64.294  2.008e-07  1.274e-09  1.240e+03  2.031e+00  1.8441e+07       2565823
+     8500  8.500000e-03        400000               6.378e-05       35.655     64.405  1.980e-07  8.715e-10  1.240e+03  2.031e+00  1.8453e+07       2565021
+     9000  9.000000e-03        400000               4.405e-05       35.653     64.502  1.927e-07  5.555e-10  1.240e+03  2.031e+00  1.8452e+07       2564303
+     9500  9.500000e-03        400000               2.635e-05       35.637     64.579  1.868e-07  3.408e-10  1.240e+03  2.031e+00  1.8493e+07       2563721
+    10000  1.000000e-02        400000               3.521e-05       35.670     64.637  1.791e-07  4.252e-10  1.240e+03  2.031e+00  1.7020e+07       2563292
+    10500  1.050000e-02        400000               7.213e-05       35.796     64.695  1.657e-07  5.330e-10  1.240e+03  2.031e+00  1.8458e+07       2562875
+    11000  1.100000e-02        400000               1.029e-04       35.955     64.791  1.446e-07  4.696e-10  1.240e+03  2.031e+00  1.7755e+07       2562230
+    11500  1.150000e-02        400000               1.394e-04       36.019     64.948  1.165e-07  9.008e-10  1.240e+03  2.031e+00  1.8222e+07       2561152
+    12000  1.200000e-02        400000               1.746e-04       36.102     65.154  8.627e-08  7.646e-10  1.240e+03  2.031e+00  1.8127e+07       2559706
+    12500  1.250000e-02        400000               1.962e-04       36.223     65.354  5.992e-08  1.239e-09  1.240e+03  2.031e+00  1.8107e+07       2558289
+    13000  1.300000e-02        400000               1.989e-04       36.362     65.484  4.309e-08  1.087e-09  1.240e+03  2.031e+00  1.5306e+07       2557359
+    13500  1.350000e-02        400000               1.932e-04       36.459     65.549  3.827e-08  1.042e-09  1.240e+03  2.031e+00  1.7115e+07       2556901
+    14000  1.400000e-02        400000               1.798e-04       36.515     65.595  4.362e-08  1.365e-09  1.240e+03  2.031e+00  1.8254e+07       2556574
+    14500  1.450000e-02        400000               1.602e-04       36.548     65.680  5.236e-08  1.640e-09  1.240e+03  2.031e+00  1.8030e+07       2555938
+    15000  1.500000e-02        400000               1.349e-04       36.589     65.870  5.604e-08  1.851e-09  1.240e+03  2.031e+00  1.7985e+07       2554499
+    15500  1.550000e-02        400000               1.083e-04       36.637     66.132  5.009e-08  1.896e-09  1.240e+03  2.031e+00  1.4191e+07       2552534
+    16000  1.600000e-02        400000               1.208e-04       36.659     66.415  3.726e-08  1.873e-09  1.240e+03  2.031e+00  1.7629e+07       2550407
+    16500  1.650000e-02        400000               1.443e-04       36.633     66.691  2.490e-08  2.002e-09  1.240e+03  2.031e+00  1.6557e+07       2548324
+    17000  1.700000e-02        400000               1.776e-04       36.577     66.975  1.948e-08  4.509e-09  1.240e+03  2.031e+00  1.7331e+07       2546243
+    17500  1.750000e-02        400000               2.105e-04       36.526     67.376  4.068e-08  1.363e-08  1.240e+03  2.031e+00  1.5587e+07       2543479
+    18000  1.800000e-02        400000               2.412e-04       36.533     67.811  8.727e-08  1.504e-08  1.240e+03  2.031e+00  1.6432e+07       2540454
+    18500  1.850000e-02        400000  m            2.646e-04       36.323     67.871  1.475e-07  1.795e-08  1.240e+03  2.031e+00  1.4729e+07       2537459
+    19000  1.900000e-02        400000               2.498e-04       36.768     68.197  2.210e-07  1.457e-08  1.240e+03  2.031e+00  1.5927e+07       2535219
+    19500  1.950000e-02        400000               2.039e-04       37.520     68.390  2.893e-07  1.254e-08  1.240e+03  2.031e+00  1.6685e+07       2533894
+    20000  2.000000e-02        400000               1.543e-04       37.877     68.515  3.398e-07  7.394e-09  1.240e+03  2.031e+00  1.5160e+07       2533051
+    20500  2.050000e-02        400000               1.151e-04       37.762     68.584  3.817e-07  6.289e-09  1.240e+03  2.031e+00  1.6886e+07       2532596
+    21000  2.100000e-02        400000               8.334e-05       37.092     68.627  4.130e-07  4.548e-09  1.240e+03  2.031e+00  1.7025e+07       2532325
+    21500  2.150000e-02        400000               9.878e-05       36.374     68.669  4.341e-07  4.120e-09  1.240e+03  2.031e+00  1.6788e+07       2532050
+    22000  2.200000e-02        400000  m    8.3e-02 1.104e-04       35.184     68.529  4.497e-07  8.697e-09  1.240e+03  2.031e+00  1.4698e+07       2531874
+    22500  2.250000e-02        400000               1.079e-04       34.148     68.546  4.541e-07  7.862e-09  1.240e+03  2.031e+00  1.4983e+07       2531759
+    23000  2.300000e-02        400000               9.004e-05       33.797     68.574  4.503e-07  9.650e-09  1.240e+03  2.031e+00  1.4397e+07       2531586
+    23500  2.350000e-02        400000               1.122e-04       33.870     68.606  4.459e-07  1.463e-08  1.240e+03  2.031e+00  1.4908e+07       2531393
+    24000  2.400000e-02        400000               9.654e-05       34.630     68.617  4.426e-07  8.226e-09  1.240e+03  2.031e+00  1.4885e+07       2531326
+    24500  2.450000e-02        400000               7.171e-05       35.493     68.621  4.391e-07  1.041e-08  1.240e+03  2.031e+00  1.4703e+07       2531296
+    25000  2.500000e-02        400000               5.415e-05       35.930     68.628  4.368e-07  7.164e-09  1.240e+03  2.031e+00  1.4614e+07       2531258
+    25500  2.550000e-02        400000               6.693e-05       35.949     68.632  4.335e-07  7.658e-09  1.240e+03  2.031e+00  1.4136e+07       2531229
+    26000  2.600000e-02        400000               9.683e-05       35.943     68.633  4.322e-07  6.135e-09  1.240e+03  2.031e+00  1.4844e+07       2531221
+    26500  2.650000e-02        400000  m            1.065e-04       35.475     68.542  4.377e-07  2.270e-08  1.240e+03  2.031e+00  1.4450e+07       2531206
+    27000  2.700000e-02        400000               1.145e-04       34.321     68.543  4.398e-07  1.424e-08  1.240e+03  2.031e+00  1.4900e+07       2531201
+    27500  2.750000e-02        400000               8.760e-05       34.431     68.546  4.329e-07  1.287e-08  1.240e+03  2.031e+00  1.4854e+07       2531183
+    28000  2.800000e-02        400000               9.481e-05       34.587     68.555  4.234e-07  8.185e-09  1.240e+03  2.031e+00  1.4737e+07       2531118
+    28500  2.850000e-02        400000               9.700e-05       34.577     68.563  4.198e-07  6.767e-09  1.240e+03  2.031e+00  1.4796e+07       2531069
+    29000  2.900000e-02        400000               1.047e-04       34.719     68.563  4.234e-07  6.584e-09  1.240e+03  2.031e+00  1.4859e+07       2531068
+    29500  2.950000e-02        400000               1.079e-04       35.049     68.563  4.283e-07  6.188e-09  1.240e+03  2.031e+00  1.4846e+07       2531068
+    30000  3.000000e-02        400000  m            1.071e-04       35.824     68.467  4.287e-07  6.126e-08  1.240e+03  2.031e+00  1.4476e+07       2531053
+    30500  3.050000e-02        400000               9.998e-05       36.376     68.467  4.249e-07  1.911e-08  1.240e+03  2.031e+00  1.4809e+07       2531050
+    31000  3.100000e-02        400000               1.012e-04       36.046     68.468  4.236e-07  1.150e-08  1.240e+03  2.031e+00  1.4914e+07       2531047
+    31500  3.150000e-02        400000               1.004e-04       35.391     68.469  4.236e-07  8.961e-09  1.240e+03  2.031e+00  1.4736e+07       2531041
+    32000  3.200000e-02        400000               1.025e-04       34.989     68.470  4.203e-07  7.903e-09  1.240e+03  2.031e+00  1.4988e+07       2531033
+    32500  3.250000e-02        400000               1.060e-04       34.832     68.471  4.155e-07  7.113e-09  1.240e+03  2.031e+00  1.4500e+07       2531026
+    33000  3.300000e-02        400000               1.075e-04       34.565     68.472  4.134e-07  6.581e-09  1.240e+03  2.031e+00  1.4922e+07       2531019
+    33500  3.350000e-02        400000               9.709e-05       34.100     68.473  4.155e-07  6.467e-09  1.240e+03  2.031e+00  1.4950e+07       2531013
+    34000  3.400000e-02        400000  m    8.4e-02 6.020e-05       33.676     68.364  4.195e-07  3.896e-08  1.240e+03  2.031e+00  1.5776e+07       2531013
+    34500  3.450000e-02        400000               4.845e-05       34.226     68.364  4.208e-07  1.924e-08  1.240e+03  2.031e+00  1.6591e+07       2531009
+    35000  3.500000e-02        400000  m            4.892e-05       35.373     68.315  4.184e-07  1.287e-08  1.240e+03  2.031e+00  1.6151e+07       2531006
+    35500  3.550000e-02        400000               4.882e-05       36.075     68.316  4.144e-07  1.031e-08  1.240e+03  2.031e+00  1.6339e+07       2531001
+    36000  3.600000e-02        400000               7.192e-05       35.981     68.316  4.118e-07  9.745e-09  1.240e+03  2.031e+00  1.6311e+07       2530999
+    36500  3.650000e-02        400000               7.736e-05       35.709     68.318  4.115e-07  9.686e-09  1.240e+03  2.031e+00  1.6312e+07       2530985
+    37000  3.700000e-02        400000               8.212e-05       35.377     68.319  4.126e-07  7.663e-09  1.240e+03  2.031e+00  1.6338e+07       2530983
+    37500  3.750000e-02        400000               4.304e-05       34.641     68.320  4.135e-07  7.450e-09  1.240e+03  2.031e+00  1.6327e+07       2530975
+    38000  3.800000e-02        400000               4.408e-05       33.690     68.320  4.135e-07  6.532e-09  1.240e+03  2.031e+00  1.6449e+07       2530974
+    38500  3.850000e-02        400000               4.531e-05       33.421     68.320  4.130e-07  5.747e-09  1.240e+03  2.031e+00  1.6568e+07       2530974
+    39000  3.900000e-02        400000  m            4.629e-05       34.089     68.210  4.124e-07  2.722e-08  1.240e+03  2.031e+00  1.6262e+07       2530974
+    39500  3.950000e-02        400000               4.700e-05       34.723     68.210  4.109e-07  1.606e-08  1.240e+03  2.031e+00  1.6607e+07       2530974
+    40000  4.000000e-02        400000  m            4.769e-05       35.249     68.183  4.091e-07  1.079e-08  1.240e+03  2.031e+00  1.6185e+07       2530970
+    40500  4.050000e-02        400000               4.835e-05       35.537     68.183  4.080e-07  8.761e-09  1.240e+03  2.031e+00  1.4763e+07       2530970
+    41000  4.100000e-02        400000               4.898e-05       35.756     68.183  4.085e-07  8.068e-09  1.240e+03  2.031e+00  1.6390e+07       2530969
+    41500  4.150000e-02        400000  m            4.940e-05       35.758     68.135  4.104e-07  1.206e-08  1.240e+03  2.031e+00  1.5973e+07       2530969
+    42000  4.200000e-02        400000               4.942e-05       35.182     68.136  4.121e-07  1.658e-08  1.240e+03  2.031e+00  1.6361e+07       2530964
+    42500  4.250000e-02        400000               4.945e-05       34.263     68.136  4.118e-07  8.693e-09  1.240e+03  2.031e+00  1.6419e+07       2530964
+    43000  4.300000e-02        400000               4.969e-05       34.425     68.136  4.097e-07  7.753e-09  1.240e+03  2.031e+00  1.6544e+07       2530964
+    43500  4.350000e-02        400000  m            3.038e-05       34.658     68.100  4.073e-07  6.415e-09  1.240e+03  2.031e+00  1.6174e+07       2530960
+    44000  4.400000e-02        400000               3.188e-05       34.803     68.100  4.063e-07  6.014e-09  1.240e+03  2.031e+00  1.5927e+07       2530959
+    44500  4.450000e-02        400000               3.512e-05       34.956     68.100  4.071e-07  5.333e-09  1.240e+03  2.031e+00  1.6554e+07       2530958
+    45000  4.500000e-02        400000               3.672e-05       35.121     68.100  4.087e-07  5.219e-09  1.240e+03  2.031e+00  1.6533e+07       2530958
+    45500  4.550000e-02        400000               3.743e-05       35.492     68.100  4.098e-07  5.381e-09  1.240e+03  2.031e+00  1.6529e+07       2530957
+    46000  4.600000e-02        400000               3.218e-05       35.892     68.101  4.101e-07  5.135e-09  1.240e+03  2.031e+00  1.6453e+07       2530955
+    46500  4.650000e-02        400000               3.324e-05       35.785     68.101  4.096e-07  4.932e-09  1.240e+03  2.031e+00  1.5814e+07       2530955
+    47000  4.700000e-02        400000               3.509e-05       35.251     68.101  4.085e-07  4.713e-09  1.240e+03  2.031e+00  1.6441e+07       2530954
+    47500  4.750000e-02        400000  m    8.4e-02 3.793e-05       34.996     68.016  4.071e-07  5.002e-09  1.240e+03  2.031e+00  1.6256e+07       2530953
+    48000  4.800000e-02        400000               3.893e-05       34.802     68.016  4.060e-07  5.090e-09  1.240e+03  2.031e+00  1.6938e+07       2530953
+    48500  4.850000e-02        400000               4.012e-05       34.610     68.016  4.060e-07  5.159e-09  1.240e+03  2.031e+00  1.6878e+07       2530953
+    49000  4.900000e-02        400000               4.116e-05       34.364     68.016  4.071e-07  5.315e-09  1.240e+03  2.031e+00  1.6813e+07       2530953
+    49500  4.950000e-02        400000               4.199e-05       34.042     68.016  4.086e-07  5.472e-09  1.240e+03  2.031e+00  1.6869e+07       2530953
+    50000  5.000000e-02        400000               4.240e-05       34.027     68.016  4.093e-07  5.310e-09  1.240e+03  2.031e+00  1.6898e+07       2530953
+    50500  5.050000e-02        400000               4.308e-05       35.365     68.016  4.086e-07  5.040e-09  1.240e+03  2.031e+00  1.6735e+07       2530953
+    51000  5.100000e-02        400000               4.338e-05       35.671     68.016  4.069e-07  4.846e-09  1.240e+03  2.031e+00  1.6623e+07       2530953
+    51500  5.150000e-02        400000  m            4.318e-05       35.643     67.973  4.057e-07  4.829e-09  1.240e+03  2.031e+00  1.6173e+07       2530952
+    52000  5.200000e-02        400000               4.154e-05       35.477     67.973  4.056e-07  4.146e-09  1.240e+03  2.031e+00  1.6703e+07       2530952
+    52500  5.250000e-02        400000               4.336e-05       35.152     67.973  4.064e-07  4.244e-09  1.240e+03  2.031e+00  1.6705e+07       2530952
+    53000  5.300000e-02        400000               4.402e-05       34.624     67.973  4.071e-07  4.307e-09  1.240e+03  2.031e+00  1.6740e+07       2530952
+    53500  5.350000e-02        400000               4.446e-05       33.760     67.973  4.074e-07  4.343e-09  1.240e+03  2.031e+00  1.6961e+07       2530952
+    54000  5.400000e-02        400000               4.364e-05       33.507     67.973  4.073e-07  4.457e-09  1.240e+03  2.031e+00  1.7104e+07       2530952
+    54500  5.450000e-02        400000               3.342e-05       34.184     67.973  4.069e-07  5.166e-09  1.240e+03  2.031e+00  1.7031e+07       2530952
+    55000  5.500000e-02        400000               2.955e-05       34.796     67.973  4.060e-07  4.277e-09  1.240e+03  2.031e+00  1.6932e+07       2530952
+    55500  5.550000e-02        400000               2.826e-05       35.135     67.973  4.050e-07  3.987e-09  1.240e+03  2.031e+00  1.6926e+07       2530952
+    56000  5.600000e-02        400000  m            2.904e-05       35.314     67.945  4.046e-07  5.707e-09  1.240e+03  2.031e+00  1.6546e+07       2530947
+    56500  5.650000e-02        400000               2.890e-05       35.374     67.945  4.051e-07  5.355e-09  1.240e+03  2.031e+00  1.6966e+07       2530947
+    57000  5.700000e-02        400000               2.891e-05       35.243     67.945  4.061e-07  5.515e-09  1.240e+03  2.031e+00  1.5989e+07       2530947
+    57500  5.750000e-02        400000               2.893e-05       34.486     67.945  4.067e-07  5.740e-09  1.240e+03  2.031e+00  1.6936e+07       2530947
+    58000  5.800000e-02        400000               2.891e-05       34.148     67.945  4.064e-07  5.651e-09  1.240e+03  2.031e+00  1.6996e+07       2530947
+    58500  5.850000e-02        400000               2.889e-05       34.615     67.945  4.055e-07  5.546e-09  1.240e+03  2.031e+00  1.6713e+07       2530947
+    59000  5.900000e-02        400000  m    8.7e-02 2.878e-05       34.783     67.930  4.045e-07  6.535e-09  1.240e+03  2.031e+00  1.6139e+07       2530947
+    59500  5.950000e-02        400000               2.878e-05       34.885     67.931  4.040e-07  5.449e-09  1.240e+03  2.031e+00  1.6421e+07       2530946
+    60000  6.000000e-02        400000               2.881e-05       34.992     67.931  4.042e-07  5.370e-09  1.240e+03  2.031e+00  1.6430e+07       2530944
+    60500  6.050000e-02        400000               2.885e-05       35.105     67.931  4.049e-07  5.262e-09  1.240e+03  2.031e+00  1.6463e+07       2530944
+    61000  6.100000e-02        400000               2.887e-05       35.213     67.931  4.057e-07  5.265e-09  1.240e+03  2.031e+00  1.6392e+07       2530944
+    61500  6.150000e-02        400000               2.910e-05       35.320     67.931  4.060e-07  4.305e-09  1.240e+03  2.031e+00  1.6202e+07       2530944
+    62000  6.200000e-02        400000               2.911e-05       35.241     67.931  4.057e-07  4.265e-09  1.240e+03  2.031e+00  1.6039e+07       2530944
+    62500  6.250000e-02        400000               2.912e-05       35.074     67.931  4.050e-07  4.247e-09  1.240e+03  2.031e+00  1.6010e+07       2530944
+    63000  6.300000e-02        400000               2.915e-05       34.965     67.931  4.043e-07  4.070e-09  1.240e+03  2.031e+00  1.5286e+07       2530944
+    63500  6.350000e-02        400000  m            2.916e-05       34.833     67.916  4.040e-07  4.000e-09  1.240e+03  2.031e+00  1.5649e+07       2530944
+    64000  6.400000e-02        400000               2.921e-05       34.678     67.916  4.042e-07  3.981e-09  1.240e+03  2.031e+00  1.5975e+07       2530944
+    64500  6.450000e-02        400000               2.915e-05       34.501     67.916  4.048e-07  3.915e-09  1.240e+03  2.031e+00  1.5947e+07       2530944
+    65000  6.500000e-02        400000               2.914e-05       34.159     67.916  4.054e-07  3.909e-09  1.240e+03  2.031e+00  1.5151e+07       2530944
+    65500  6.550000e-02        400000               2.911e-05       33.617     67.916  4.056e-07  3.875e-09  1.240e+03  2.031e+00  1.6170e+07       2530944
+    66000  6.600000e-02        400000               2.909e-05       35.050     67.916  4.053e-07  3.888e-09  1.240e+03  2.031e+00  1.6274e+07       2530944
+    66500  6.650000e-02        400000               2.904e-05       35.358     67.916  4.046e-07  3.866e-09  1.240e+03  2.031e+00  1.6334e+07       2530944
+    67000  6.700000e-02        400000               2.898e-05       35.388     67.916  4.040e-07  3.850e-09  1.240e+03  2.031e+00  1.6329e+07       2530944
+    67500  6.750000e-02        400000               2.902e-05       35.278     67.916  4.039e-07  3.860e-09  1.240e+03  2.031e+00  1.6368e+07       2530944
+    68000  6.800000e-02        400000  m            2.902e-05       35.039     67.904  4.044e-07  3.889e-09  1.240e+03  2.031e+00  1.6069e+07       2530944
+    68500  6.850000e-02        400000               2.906e-05       34.628     67.904  4.048e-07  3.862e-09  1.240e+03  2.031e+00  1.6428e+07       2530944
+    69000  6.900000e-02        400000               2.909e-05       33.692     67.904  4.051e-07  3.819e-09  1.240e+03  2.031e+00  1.6467e+07       2530944
+    69500  6.950000e-02        400000               2.912e-05       33.561     67.904  4.050e-07  3.806e-09  1.240e+03  2.031e+00  1.5479e+07       2530944
+    70000  7.000000e-02        400000               2.913e-05       34.410     67.904  4.048e-07  3.781e-09  1.240e+03  2.031e+00  1.6078e+07       2530944
+    70500  7.050000e-02        400000               2.920e-05       34.790     67.904  4.043e-07  3.723e-09  1.240e+03  2.031e+00  1.5935e+07       2530944
+    71000  7.100000e-02        400000               2.915e-05       35.011     67.904  4.039e-07  3.709e-09  1.240e+03  2.031e+00  1.5953e+07       2530944
+    71500  7.150000e-02        400000               2.912e-05       35.145     67.904  4.038e-07  3.707e-09  1.240e+03  2.031e+00  1.5946e+07       2530944
+    72000  7.200000e-02        400000               2.909e-05       35.153     67.904  4.041e-07  3.784e-09  1.240e+03  2.031e+00  1.5997e+07       2530944
+    72500  7.250000e-02        400000  m    8.7e-02 2.905e-05       34.964     67.895  4.046e-07  3.744e-09  1.240e+03  2.031e+00  1.6001e+07       2530944
+    73000  7.300000e-02        400000               2.907e-05       34.091     67.895  4.048e-07  3.748e-09  1.240e+03  2.031e+00  1.6925e+07       2530944
+    73500  7.350000e-02        400000               2.904e-05       34.334     67.895  4.046e-07  3.733e-09  1.240e+03  2.031e+00  1.6833e+07       2530944
+    74000  7.400000e-02        400000               2.902e-05       34.742     67.895  4.041e-07  3.671e-09  1.240e+03  2.031e+00  1.6635e+07       2530944
+    74500  7.450000e-02        400000               2.899e-05       34.858     67.895  4.035e-07  3.649e-09  1.240e+03  2.031e+00  1.6575e+07       2530944
+    75000  7.500000e-02        400000               2.896e-05       34.906     67.895  4.032e-07  3.644e-09  1.240e+03  2.031e+00  1.6631e+07       2530944
+    75500  7.550000e-02        400000               2.892e-05       34.959     67.895  4.032e-07  3.638e-09  1.240e+03  2.031e+00  1.6657e+07       2530944
+    76000  7.600000e-02        400000               2.894e-05       34.997     67.895  4.035e-07  3.687e-09  1.240e+03  2.031e+00  1.6610e+07       2530944
+    76500  7.650000e-02        400000               2.895e-05       34.906     67.895  4.037e-07  3.700e-09  1.240e+03  2.031e+00  1.6510e+07       2530944
+    77000  7.700000e-02        400000  m            2.903e-05       34.583     67.888  4.038e-07  3.836e-09  1.240e+03  2.031e+00  1.6182e+07       2530942
+    77500  7.750000e-02        400000               2.903e-05       34.939     67.888  4.035e-07  3.822e-09  1.240e+03  2.031e+00  1.6861e+07       2530942
+    78000  7.800000e-02        400000               3.673e-05       34.983     67.888  4.031e-07  3.770e-09  1.240e+03  2.031e+00  1.6857e+07       2530942
+    78500  7.850000e-02        400000               3.494e-05       34.910     67.889  4.027e-07  3.885e-09  1.240e+03  2.031e+00  1.6907e+07       2530936
+    79000  7.900000e-02        400000               3.717e-05       34.808     67.889  4.025e-07  3.677e-09  1.240e+03  2.031e+00  1.6955e+07       2530935
+    79500  7.950000e-02        400000               4.427e-05       34.698     67.889  4.026e-07  3.639e-09  1.240e+03  2.031e+00  1.6953e+07       2530935
+    80000  8.000000e-02        400000               4.964e-05       34.553     67.889  4.029e-07  3.695e-09  1.240e+03  2.031e+00  1.6966e+07       2530933
+    80500  8.050000e-02        400000               5.484e-05       34.165     67.889  4.031e-07  3.693e-09  1.240e+03  2.031e+00  1.6954e+07       2530933
+    81000  8.100000e-02        400000               5.317e-05       33.596     67.890  4.031e-07  3.787e-09  1.240e+03  2.031e+00  1.6303e+07       2530929
+    81500  8.150000e-02        400000  m            2.944e-05       34.902     67.882  4.029e-07  4.623e-09  1.240e+03  2.031e+00  1.6378e+07       2530928
+    82000  8.200000e-02        400000               2.930e-05       35.162     67.882  4.025e-07  4.591e-09  1.240e+03  2.031e+00  1.6643e+07       2530928
+    82500  8.250000e-02        400000               2.931e-05       35.216     67.882  4.022e-07  3.554e-09  1.240e+03  2.031e+00  1.5409e+07       2530928
+    83000  8.300000e-02        400000               3.036e-05       35.141     67.882  4.022e-07  3.533e-09  1.240e+03  2.031e+00  1.6635e+07       2530928
+    83500  8.350000e-02        400000               3.424e-05       34.957     67.882  4.024e-07  3.528e-09  1.240e+03  2.031e+00  1.6651e+07       2530928
+    84000  8.400000e-02        400000               4.613e-05       34.636     67.882  4.026e-07  3.554e-09  1.240e+03  2.031e+00  1.5659e+07       2530928
+    84500  8.450000e-02        400000               4.220e-05       33.846     67.883  4.027e-07  4.532e-09  1.240e+03  2.031e+00  1.6721e+07       2530927
+    85000  8.500000e-02        400000               3.230e-05       33.835     67.884  4.026e-07  4.923e-09  1.240e+03  2.031e+00  1.6733e+07       2530921
+    85500  8.550000e-02        400000               3.588e-05       34.518     67.884  4.024e-07  4.404e-09  1.240e+03  2.031e+00  1.6996e+07       2530921
+    86000  8.600000e-02        400000  m    6.8e-02 3.774e-05       34.787     67.879  4.021e-07  4.358e-09  1.240e+03  2.031e+00  1.6630e+07       2530917
+    86500  8.650000e-02        400000               4.104e-05       34.934     67.879  4.018e-07  4.285e-09  1.240e+03  2.031e+00  1.6982e+07       2530917
+    87000  8.700000e-02        400000               4.178e-05       35.002     67.879  4.018e-07  4.167e-09  1.240e+03  2.031e+00  1.6938e+07       2530917
+    87500  8.750000e-02        400000               3.967e-05       34.967     67.879  4.020e-07  4.406e-09  1.240e+03  2.031e+00  1.6507e+07       2530916
+    88000  8.800000e-02        400000               3.670e-05       34.766     67.879  4.022e-07  4.240e-09  1.240e+03  2.031e+00  1.7017e+07       2530914
+    88500  8.850000e-02        400000               3.398e-05       33.958     67.879  4.023e-07  4.238e-09  1.240e+03  2.031e+00  1.5743e+07       2530914
+    89000  8.900000e-02        400000               3.466e-05       34.482     67.880  4.022e-07  4.080e-09  1.240e+03  2.031e+00  1.6872e+07       2530911
+    89500  8.950000e-02        400000  m            3.478e-05       34.784     67.875  4.019e-07  4.050e-09  1.240e+03  2.031e+00  1.6307e+07       2530911
+    90000  9.000000e-02        400000               3.575e-05       34.869     67.875  4.017e-07  4.001e-09  1.240e+03  2.031e+00  1.6479e+07       2530911
+    90500  9.050000e-02        400000               3.705e-05       34.900     67.875  4.015e-07  3.906e-09  1.240e+03  2.031e+00  1.6633e+07       2530911
+    91000  9.100000e-02        400000               3.801e-05       34.913     67.875  4.015e-07  3.934e-09  1.240e+03  2.031e+00  1.6683e+07       2530911
+    91500  9.150000e-02        400000               3.178e-05       34.877     67.875  4.016e-07  4.105e-09  1.240e+03  2.031e+00  1.6683e+07       2530911
+    92000  9.200000e-02        400000               3.455e-05       34.674     67.875  4.018e-07  3.947e-09  1.240e+03  2.031e+00  1.6684e+07       2530911
+    92500  9.250000e-02        400000               3.335e-05       34.051     67.875  4.018e-07  3.972e-09  1.240e+03  2.031e+00  1.6774e+07       2530910
+    93000  9.300000e-02        400000               2.914e-05       34.787     67.876  4.016e-07  3.688e-09  1.240e+03  2.031e+00  1.7052e+07       2530909
+    93500  9.350000e-02        400000  m            2.914e-05       34.886     67.872  4.013e-07  3.675e-09  1.240e+03  2.031e+00  1.6698e+07       2530909
+    94000  9.400000e-02        400000               3.197e-05       34.859     67.872  4.010e-07  3.654e-09  1.240e+03  2.031e+00  1.7044e+07       2530909
+    94500  9.450000e-02        400000               3.434e-05       34.797     67.872  4.009e-07  3.597e-09  1.240e+03  2.031e+00  1.7023e+07       2530909
+    95000  9.500000e-02        400000               3.748e-05       34.701     67.872  4.009e-07  3.602e-09  1.240e+03  2.031e+00  1.5336e+07       2530909
+    95500  9.550000e-02        400000               4.013e-05       34.533     67.872  4.009e-07  3.595e-09  1.240e+03  2.031e+00  1.5305e+07       2530909
+    96000  9.600000e-02        400000               4.229e-05       34.054     67.872  4.009e-07  3.601e-09  1.240e+03  2.031e+00  1.7058e+07       2530909
+    96500  9.650000e-02        400000               4.474e-05       33.757     67.872  4.008e-07  3.596e-09  1.240e+03  2.031e+00  1.7033e+07       2530909
+    97000  9.700000e-02        400000  m    6.8e-02 4.829e-05       34.752     67.867  4.006e-07  4.017e-09  1.240e+03  2.031e+00  1.6223e+07       2530909
+    97500  9.750000e-02        400000               2.910e-05       35.024     67.868  4.003e-07  3.804e-09  1.240e+03  2.031e+00  1.4273e+07       2530908
+    98000  9.800000e-02        400000               2.910e-05       35.081     67.868  4.001e-07  3.739e-09  1.240e+03  2.031e+00  1.6257e+07       2530908
+    98500  9.850000e-02        400000               2.910e-05       35.031     67.868  4.000e-07  3.614e-09  1.240e+03  2.031e+00  1.4950e+07       2530908
+    99000  9.900000e-02        400000               2.911e-05       34.878     67.868  4.000e-07  3.604e-09  1.240e+03  2.031e+00  1.5797e+07       2530908
+    99500  9.950000e-02        400000               2.912e-05       34.596     67.868  4.000e-07  3.584e-09  1.240e+03  2.031e+00  1.6651e+07       2530908
+   100000  1.000000e-01        400000               2.913e-05       33.733     67.868  4.000e-07  3.587e-09  1.240e+03  2.031e+00  1.6733e+07       2530908
+
+Profiling .........................................  tot. time  ( GPU )   avginb  maxinb     count  percent
+sim ...............................................  2.453e+06            0.000   0.000         1  100.00%
+  message
+  hw_device_init
+    mpi_comm_world
+    init_cuda
+  global
+  update_ghost_config
+  io_config
+  drivers
+    init_drivers
+    setup_drivers
+      register_rshape
+      register_rshape
+      register_rshape
+    backup_drivers
+    driver_vertices
+  domain
+  grid_flavor_dem_fragmentation
+  particle_regions
+  input_data ......................................  3.798e+03            0.001   0.001         1   0.15%
+    read_conf_rockable ............................  3.179e+03            0.120   0.120         1   0.13%
+    density_from_shape
+    inertia_from_shape
+    set_velocity
+    dem_cost_model
+    load_balance_rcb ..............................  3.831e+02            0.044   0.044         1   0.02%
+    migrate_cell_particles
+    replicate_domain
+    multimat_contact_params
+    drivers_contact_params
+    inner_bond_params
+  check_input_data
+    update_traversals
+    check_homothety
+    check_group_completeness
+  init_rcut_max
+    dem_rcut_max
+    nbh_dist
+    check_rcut
+  grid_memory_compact
+  print_domain
+  print_drivers
+  driver_extractor_summary
+  write_shape_file
+  performance_adviser .............................  4.261e+02            0.044   0.044         1   0.02%
+  first_iteration .................................  5.842e+03            0.001   0.001         1   0.24%
+    init_particles ................................  3.654e+02            0.020   0.020         1   0.01%
+      move_particles
+      extend_domain
+      load_balance
+        dem_cost_model
+        load_balance_rcb
+      migrate_particles
+        migrate_cell_particles_interaction_opt
+        rebuild_amr
+        backup_dem
+      ghost_full_update
+        dem_ghost_comm_scheme
+        ghost_update_all
+        update_traversals
+        compute_all_vertices
+          compute_vertices
+          driver_vertices
+      grid_memory_compact
+      grid_rshape_driver
+      init_update_particle_neighbors ..............  2.800e+02            0.027   0.027         1   0.01%
+        amr_grid_pairs
+        check_polyhedra_cell_size
+        chunk_neighbors_contact
+        prepro_fragmentation
+          stick_polyhedra
+        nbh_polyhedron
+        update_persistent_interactions
+        update_interaction_ghost
+        classify_interactions
+        update_interfaces
+        stats_interactions
+    reset_force_moment
+    compute_force .................................  2.447e+03            0.008   0.008         1   0.10%
+      contact_multimat_polyhedron .................  2.435e+03            0.009   0.009         1   0.10%
+      inner_bond_polyhedron
+    dt_critical
+      min_mass
+      check_dt_critical
+    simulation_state
+    print_simulation_state
+    dump_data_paraview ............................  2.966e+03            0.001   0.001         1   0.12%
+      timestep_paraview_file
+      message
+      message
+      particle_write_paraview_generic .............  2.805e+03            0.057   0.057         1   0.11%
+        write_paraview_polyhedra_pvtu .............  1.202e+03            0.096   0.096         1   0.05%
+        write_paraview_obb_particles ..............  2.669e+02            0.326   0.326         1   0.01%
+        timestep_paraview_file
+        message
+        message
+        write_paraview_interfaces .................  1.336e+03            0.109   0.109         1   0.05%
+      paraview_driver
+      contact_network_paraview
+        timestep_paraview_file
+        dump_contact_network
+    next_time_step
+  loop ............................................  2.442e+06            0.000   0.000         1  99.59% / 100.00%
+    start_iteration ...............................  1.686e+03            0.420   7.214    100000   0.07% /  0.07%
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      trigger_thermo_state ........................  2.964e+02            0.621  11.859    100000   0.01% /  0.01%
+        boolean_or
+        boolean_or
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      nth_timestep
+      boolean_or
+    scheme ........................................  2.392e+06            0.027  14.587    100000  97.54% / 97.94%
+      combined_compute_prolog .....................  5.302e+03            0.190  12.773    100000   0.22% /  0.22%
+      push_f_v_r_driver
+      push_f_v_driver
+      push_av_to_quat_driver
+      check_and_update_particles ..................  8.062e+05            0.438  19.496    100000  32.87% / 33.01%
+        trigger_move_particles ....................  6.519e+05            0.584  20.147    100000  26.58% / 26.69%
+          evaluate_particle_displ .................  6.446e+05            0.590  20.312    100000  26.28% / 26.39%
+            vertex_displ_over .....................  4.737e+05            0.826  21.104    100000  19.31% / 19.39%
+            apply_interface_fracture_criterion ....  1.656e+05            0.002   0.252    100000   6.75% /  6.78%
+            interface_updater .....................  3.358e+02            0.314   2.671     15862   0.01% /  0.01%
+              broken_interface_friction_updater ...  3.031e+02            0.328   2.043     15862   0.01% /  0.01%
+            add_broken_interface_ghost_contacts ...  2.346e+03            0.390   8.752    100000   0.10% /  0.10%
+            add_broken_interface_contacts .........  2.013e+03            0.938  17.523    100000   0.08% /  0.08%
+            boolean_or
+          driver_displ_over .......................  6.967e+03            0.225  11.905    100000   0.28% /  0.29%
+          boolean_or
+        boolean_or
+        update_particles_full .....................  6.133e+03            0.113   0.184        23   0.25% /  0.25%
+          backup_drivers
+          particle_generator
+            message
+            check_homothety
+          update_particles_full_body ..............  6.122e+03            0.114   0.184        23   0.25% /  0.25%
+            compress_data .........................  5.108e+02            0.353   1.331        23   0.02% /  0.02%
+              unclassify_interactions .............  3.664e+02            0.442   1.411        23   0.01% /  0.02%
+              compress_interaction
+              interaction_consistency_checker
+                check_consistency_grid_classifier
+            move_particles_interaction_opt
+            trigger_load_balance
+              trigger_lb_tmp
+                nth_timestep
+              extend_domain
+              boolean_or
+            load_balancing_if_triggered
+              load_balance
+                dem_cost_model
+                load_balance_rcb
+              grid_rshape_driver
+            parallel_update_particles .............  5.236e+03            0.132   0.210        23   0.21% /  0.21%
+              migrate_particles
+                migrate_cell_particles_interaction_opt
+                rebuild_amr
+                backup_dem
+              ghost_full_update ...................  2.502e+02            0.287   0.686        23   0.01% /  0.01%
+                dem_ghost_comm_scheme
+                ghost_update_all
+                update_traversals
+                compute_all_vertices
+                  compute_vertices
+                  driver_vertices
+              grid_memory_compact
+              grid_rshape_driver
+              update_particle_neighbors ...........  4.722e+03            0.145   0.237        23   0.19% /  0.19%
+                amr_grid_pairs
+                check_polyhedra_cell_size
+                chunk_neighbors_impl ..............  4.628e+03            0.147   0.239        23   0.19% /  0.19%
+                  chunk_neighbors_contact
+                  update_persistent_interactions ..  3.391e+02            0.245   0.334        23   0.01% /  0.01%
+                  nbh_polyhedron ..................  1.680e+03            0.597   0.869        23   0.07% /  0.07%
+                  update_interaction_ghost ........  9.119e+02            0.732   0.975        23   0.04% /  0.04%
+                  classify_interactions ...........  1.245e+03            0.350   0.616        23   0.05% /  0.05%
+                  update_interfaces
+        update_particles_fast .....................  1.472e+05            0.219   2.030     99977   6.00% /  6.02%
+          update_particles_fast_body ..............  1.469e+05            0.220   2.033     99977   5.99% /  6.01%
+            ghost_update_rq .......................  4.090e+04            0.361   2.441     99977   1.67% /  1.67%
+            compute_vertices ......................  1.049e+05            0.180   2.098     99977   4.28% /  4.29%
+            driver_vertices .......................  7.954e+02            0.360  17.472     99977   0.03% /  0.03%
+        lb_event_counter
+      reset_force_driver ..........................  8.902e+02            0.319  16.621    100000   0.04% /  0.04%
+      reset_force_moment ..........................  3.760e+03            0.216  11.080    100000   0.15% /  0.15%
+      compute_force ...............................  1.561e+06            0.264   1.460    100000  63.64% / 63.90%
+        contact_multimat_polyhedron ...............  4.840e+05            0.529   1.683    100000  19.73% / 19.82%
+        inner_bond_polyhedron .....................  1.076e+06            0.277   1.964    100000  43.89% / 44.07%
+      update_stress_tensor
+        compute_stress_tensor
+          reset_stress
+          stress_tensor
+          set_div_stress_v
+      force_to_accel ..............................  3.888e+03            0.248  11.939    100000   0.16% /  0.16%
+      force_to_accel_driver
+      push_f_v_driver
+      combined_compute_epilog .....................  9.044e+03            0.238   9.829    100000   0.37% /  0.37%
+    end_iteration .................................  1.173e+04            0.420  20.165    100000   0.48% /  0.48%
+      thermo_state_if_triggered ...................  1.018e+04            0.072   0.096       201   0.42% /  0.42%
+        simulation_state ..........................  1.018e+04            0.072   0.096       201   0.42% /  0.42%
+      analyses_if_triggered
+      driver_extractor_if_triggered
+        driver_extractor_require_force_moment
+        trigger_driver_force_moment
+          compute_driver_force_moment
+        driver_extractor
+      dump_data_if_triggered
+        cleanup_before_dump
+          extend_domain
+          load_balance
+            dem_cost_model
+            load_balance_rcb
+          update_particles_full_body
+            compress_data
+              unclassify_interactions
+              compress_interaction
+              interaction_consistency_checker
+                check_consistency_grid_classifier
+            move_particles_interaction_opt
+            trigger_load_balance
+              trigger_lb_tmp
+                nth_timestep
+              extend_domain
+              boolean_or
+            load_balancing_if_triggered
+              load_balance
+                dem_cost_model
+                load_balance_rcb
+              grid_rshape_driver
+            parallel_update_particles
+              migrate_particles
+                migrate_cell_particles_interaction_opt
+                rebuild_amr
+                backup_dem
+              ghost_full_update
+                dem_ghost_comm_scheme
+                ghost_update_all
+                update_traversals
+                compute_all_vertices
+                  compute_vertices
+                  driver_vertices
+              grid_memory_compact
+              grid_rshape_driver
+              update_particle_neighbors
+                amr_grid_pairs
+                check_polyhedra_cell_size
+                chunk_neighbors_impl
+                  chunk_neighbors_contact
+                  update_persistent_interactions
+                  nbh_polyhedron
+                  update_interaction_ghost
+                  classify_interactions
+                  update_interfaces
+        dump_data_particles
+          timestep_paraview_file
+          message
+          message
+          compress_data
+            unclassify_interactions
+            compress_interaction
+            interaction_consistency_checker
+              check_consistency_grid_classifier
+          stats_interactions
+          write_dump_particle_fragmentation
+          write_op_drivers
+          dump_drivers
+          chunk_neighbors_impl
+            chunk_neighbors_contact
+            update_persistent_interactions
+            nbh_polyhedron
+            update_interaction_ghost
+            classify_interactions
+            update_interfaces
+      dump_paraview_if_triggered
+        dump_data_paraview
+          timestep_paraview_file
+          message
+          message
+          particle_write_paraview_generic
+            write_paraview_polyhedra_pvtu
+            write_paraview_obb_particles
+            timestep_paraview_file
+            message
+            message
+            write_paraview_interfaces
+          paraview_driver
+          contact_network_paraview
+            timestep_paraview_file
+            dump_contact_network
+      print_log_if_triggered
+        print_simulation_state
+      dump_thermo_if_triggered
+      dump_stress_tensor_if_triggered
+        domain_volume
+        avg_stress_tensor
+        write_stress_tensor
+    next_time_step ................................  2.553e+02            0.672  19.865    100000   0.01% /  0.01%
+    sim_continue
+  finalize_cuda
+==================================
+
+ 
+
+-----------------------------------------------------------
+
+
+
+CINES Job Report:
+ 
+----------------- 
+
+  o  Estimated energy consumption: 1787217 Joules 
+  (representing ~ 60% of the maximum nodes utilization)
